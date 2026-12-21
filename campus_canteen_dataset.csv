@@ -1,0 +1,1501 @@
+Date,Day,Weather,Student Attendance,Previous Sales,Food Item,Festival or Holiday,Quantity Prepared,Food Demand,Actual Sales,Food Wastage
+2025-07-01,Tuesday,Cloudy,950,195,Veg Thali,Regular Day,227,228,227,0
+2025-07-01,Tuesday,Cloudy,950,135,Masala Dosa,Regular Day,192,161,161,31
+2025-07-01,Tuesday,Cloudy,950,120,Fried Rice,Regular Day,141,129,129,12
+2025-07-01,Tuesday,Cloudy,950,150,Samosa,Regular Day,183,185,183,0
+2025-07-01,Tuesday,Cloudy,950,92,Veg Sandwich,Regular Day,121,110,110,11
+2025-07-01,Tuesday,Cloudy,950,88,Cold Coffee,Regular Day,113,106,106,7
+2025-07-02,Wednesday,Cloudy,903,227,Veg Thali,Regular Day,278,231,231,47
+2025-07-02,Wednesday,Cloudy,903,161,Masala Dosa,Regular Day,164,179,164,0
+2025-07-02,Wednesday,Cloudy,903,129,Fried Rice,Regular Day,154,149,149,5
+2025-07-02,Wednesday,Cloudy,903,183,Samosa,Regular Day,193,170,170,23
+2025-07-02,Wednesday,Cloudy,903,110,Veg Sandwich,Regular Day,116,118,116,0
+2025-07-02,Wednesday,Cloudy,903,106,Cold Coffee,Regular Day,106,98,98,8
+2025-07-03,Thursday,Sunny,794,231,Veg Thali,Regular Day,256,189,189,67
+2025-07-03,Thursday,Sunny,794,164,Masala Dosa,Regular Day,168,115,115,53
+2025-07-03,Thursday,Sunny,794,149,Fried Rice,Regular Day,159,123,123,36
+2025-07-03,Thursday,Sunny,794,170,Samosa,Regular Day,189,155,155,34
+2025-07-03,Thursday,Sunny,794,116,Veg Sandwich,Regular Day,131,97,97,34
+2025-07-03,Thursday,Sunny,794,98,Cold Coffee,Regular Day,121,121,121,0
+2025-07-04,Friday,Rainy,,189,Veg Thali,Regular Day,201,187,187,14
+2025-07-04,Friday,Rainy,677,115,Masala Dosa,Regular Day,154,144,144,10
+2025-07-04,Friday,Rainy,677,123,Fried Rice,Regular Day,133,118,118,15
+2025-07-04,Friday,Rainy,677,155,Samosa,Regular Day,186,197,186,0
+2025-07-04,Friday,Rainy,677,97,Veg Sandwich,Regular Day,99,86,86,13
+2025-07-04,Friday,Rainy,677,121,Cold Coffee,Regular Day,81,47,47,34
+2025-07-05,Saturday,Cloudy,463,187,Veg Thali,Regular Day,172,119,119,53
+2025-07-05,Saturday,Cloudy,463,144,Masala Dosa,Regular Day,127,76,76,51
+2025-07-05,Saturday,Cloudy,463,118,Fried Rice,Regular Day,110,62,62,48
+2025-07-05,Saturday,Cloudy,463,186,Samosa,Regular Day,127,98,98,29
+2025-07-05,Saturday,Cloudy,463,86,Veg Sandwich,Regular Day,72,47,47,25
+2025-07-05,Saturday,Cloudy,463,47,Cold Coffee,Regular Day,59,45,45,14
+2025-07-06,Sunday,Sunny,304,119,Veg Thali,Regular Day,101,68,68,33
+2025-07-06,Sunday,Sunny,304,76,Masala Dosa,Regular Day,81,72,72,9
+2025-07-06,Sunday,Sunny,304,62,Fried Rice,Regular Day,57,41,41,16
+2025-07-06,Sunday,Sunny,304,98,Samosa,Regular Day,82,60,60,22
+2025-07-06,Sunday,Sunny,304,47,Veg Sandwich,Regular Day,53,38,38,15
+2025-07-06,Sunday,Sunny,304,45,Cold Coffee,Regular Day,52,61,52,0
+2025-07-07,Monday,Rainy,866,68,Veg Thali,Regular Day,164,213,164,0
+2025-07-07,Monday,Rainy,866,72,Masala Dosa,Regular Day,164,179,164,0
+2025-07-07,Monday,Rainy,866,41,Fried Rice,Regular Day,121,152,121,0
+2025-07-07,Monday,Rainy,866,60,Samosa,Regular Day,206,232,206,0
+2025-07-07,Monday,Rainy,866,38,Veg Sandwich,Regular Day,80,87,80,0
+2025-07-07,Monday,Rainy,866,52,Cold Coffee,Regular Day,53,73,53,0
+2025-07-08,Tuesday,Cloudy,870,164,Veg Thali,Regular Day,208,204,204,4
+2025-07-08,Tuesday,Cloudy,870,164,Masala Dosa,Regular Day,190,146,146,44
+2025-07-08,Tuesday,Cloudy,870,121,Fried Rice,Regular Day,151,146,146,5
+2025-07-08,Tuesday,Cloudy,870,206,Samosa,Regular Day,242,197,197,45
+2025-07-08,Tuesday,Cloudy,870,80,Veg Sandwich,Regular Day,110,107,107,3
+2025-07-08,Tuesday,Cloudy,870,53,Cold Coffee,Regular Day,81,84,81,0
+2025-07-09,Wednesday,Sunny,935,204,Veg Thali,Regular Day,255,216,216,39
+2025-07-09,Wednesday,Sunny,935,146,Masala Dosa,Regular Day,188,153,153,35
+2025-07-09,Wednesday,Sunny,935,146,Fried Rice,Regular Day,169,141,141,28
+2025-07-09,Wednesday,Sunny,935,197,Samosa,Regular Day,175,170,170,5
+2025-07-09,Wednesday,Sunny,935,107,Veg Sandwich,Regular Day,128,109,109,19
+2025-07-09,Wednesday,Sunny,935,81,Cold Coffee,Regular Day,145,158,145,0
+2025-07-10,Thursday,Sunny,915,216,Veg Thali,Regular Day,270,217,217,53
+2025-07-10,Thursday,Sunny,915,153,Masala Dosa,Regular Day,195,157,157,38
+2025-07-10,Thursday,Sunny,915,141,Fried Rice,Regular Day,144,148,144,0
+2025-07-10,Thursday,Sunny,915,170,Samosa,Regular Day,193,165,165,28
+2025-07-10,Thursday,Sunny,915,109,Veg Sandwich,Regular Day,130,115,115,15
+2025-07-10,Thursday,Sunny,915,145,Cold Coffee,Regular Day,163,134,134,29
+2025-07-11,Friday,Rainy,753,217,Veg Thali,Regular Day,236,190,190,46
+2025-07-11,Friday,Rainy,753,157,Masala Dosa,Regular Day,168,151,151,17
+2025-07-11,Friday,Rainy,753,144,Fried Rice,Regular Day,178,127,127,51
+2025-07-11,Friday,Rainy,753,165,Samosa,Regular Day,211,190,190,21
+2025-07-11,Friday,Rainy,753,115,Veg Sandwich,Regular Day,99,75,75,24
+2025-07-11,Friday,Rainy,753,134,Cold Coffee,Regular Day,98,58,58,40
+2025-07-12,Saturday,Rainy,421,190,Veg Thali,Regular Day,146,127,127,19
+2025-07-12,Saturday,Rainy,421,151,Masala Dosa,Regular Day,141,98,98,43
+2025-07-12,Saturday,Rainy,421,127,Fried Rice,Regular Day,101,78,78,23
+2025-07-12,Saturday,Rainy,421,190,Samosa,Regular Day,164,110,110,54
+2025-07-12,Saturday,Rainy,421,75,Veg Sandwich,Regular Day,70,44,44,26
+2025-07-12,Saturday,Rainy,421,58,Cold Coffee,Regular Day,45,34,34,11
+2025-07-13,Sunday,Cloudy,290,127,Veg Thali,Regular Day,100,53,53,47
+2025-07-13,Sunday,Cloudy,290,98,Masala Dosa,Regular Day,84,72,72,12
+2025-07-13,Sunday,Cloudy,290,78,Fried Rice,Regular Day,69,57,57,12
+2025-07-13,Sunday,Cloudy,290,110,Samosa,Regular Day,103,65,65,38
+2025-07-13,Sunday,Cloudy,290,44,Veg Sandwich,Regular Day,41,24,24,17
+2025-07-13,Sunday,Cloudy,290,34,Cold Coffee,Regular Day,42,26,26,16
+2025-07-14,Monday,Rainy,833,53,Veg Thali,Regular Day,164,193,164,0
+2025-07-14,Monday,Rainy,833,72,Masala Dosa,Regular Day,141,167,141,0
+2025-07-14,Monday,Rainy,833,57,Fried Rice,Regular Day,141,151,141,0
+2025-07-14,Monday,Rainy,833,65,Samosa,Regular Day,185,208,185,0
+2025-07-14,Monday,Rainy,833,24,Veg Sandwich,Regular Day,76,109,76,0
+2025-07-14,Monday,Rainy,833,26,Cold Coffee,Regular Day,52,60,52,0
+2025-07-15,Tuesday,Hot,877,164,Veg Thali,Regular Day,191,183,183,8
+2025-07-15,Tuesday,Hot,877,141,Masala Dosa,Regular Day,152,131,131,21
+2025-07-15,Tuesday,Hot,877,141,Fried Rice,Regular Day,169,127,127,42
+2025-07-15,Tuesday,Hot,877,185,Samosa,Regular Day,173,138,138,35
+2025-07-15,Tuesday,Hot,877,76,Veg Sandwich,Regular Day,115,127,115,0
+2025-07-15,Tuesday,Hot,877,52,Cold Coffee,Regular Day,134,181,134,0
+2025-07-16,Wednesday,Cloudy,834,183,Veg Thali,Regular Day,255,219,219,36
+2025-07-16,Wednesday,Cloudy,834,131,Masala Dosa,Regular Day,170,161,161,9
+2025-07-16,Wednesday,Cloudy,834,127,Fried Rice,Regular Day,138,122,122,16
+2025-07-16,Wednesday,Cloudy,834,138,Samosa,Regular Day,187,170,170,17
+2025-07-16,Wednesday,Cloudy,834,115,Veg Sandwich,Regular Day,117,91,91,26
+2025-07-16,Wednesday,Cloudy,834,134,Cold Coffee,Regular Day,143,100,100,43
+2025-07-17,Thursday,Rainy,846,219,Veg Thali,Regular Day,236,241,236,0
+2025-07-17,Thursday,Rainy,846,161,Masala Dosa,Regular Day,180,188,180,0
+2025-07-17,Thursday,Rainy,846,122,Fried Rice,Regular Day,163,161,161,2
+2025-07-17,Thursday,Rainy,846,170,Samosa,Regular Day,235,213,213,22
+2025-07-17,Thursday,Rainy,846,91,Veg Sandwich,Regular Day,104,82,82,22
+2025-07-17,Thursday,Rainy,846,100,Cold Coffee,Regular Day,87,64,64,23
+2025-07-18,Friday,Rainy,703,236,Veg Thali,Regular Day,228,191,191,37
+2025-07-18,Friday,Rainy,703,180,Masala Dosa,Regular Day,195,142,142,53
+2025-07-18,Friday,Rainy,703,161,Fried Rice,Regular Day,184,142,142,42
+2025-07-18,Friday,Rainy,703,213,Samosa,Regular Day,257,206,206,51
+2025-07-18,Friday,Rainy,703,82,Veg Sandwich,Regular Day,85,79,79,6
+2025-07-18,Friday,Rainy,703,64,Cold Coffee,Regular Day,66,48,48,18
+2025-07-19,Saturday,Sunny,475,191,Veg Thali,Regular Day,142,98,98,44
+2025-07-19,Saturday,Sunny,,142,Masala Dosa,Regular Day,122,91,91,31
+2025-07-19,Saturday,Sunny,475,142,Fried Rice,Regular Day,126,60,60,66
+2025-07-19,Saturday,Sunny,475,206,Samosa,Regular Day,156,86,86,70
+2025-07-19,Saturday,Sunny,475,79,Veg Sandwich,Regular Day,70,54,54,16
+2025-07-19,Saturday,Sunny,475,48,Cold Coffee,Regular Day,60,51,51,9
+2025-07-20,Sunday,Rainy,144,98,Veg Thali,Regular Day,90,55,55,35
+2025-07-20,Sunday,Rainy,144,91,Masala Dosa,Regular Day,83,54,54,29
+2025-07-20,Sunday,Rainy,144,60,Fried Rice,Regular Day,55,49,49,6
+2025-07-20,Sunday,Rainy,144,86,Samosa,Regular Day,83,87,83,0
+2025-07-20,Sunday,Rainy,144,54,Veg Sandwich,Regular Day,39,41,39,0
+2025-07-20,Sunday,Rainy,144,51,Cold Coffee,Regular Day,34,12,12,22
+2025-07-21,Monday,Rainy,957,55,Veg Thali,Regular Day,177,225,177,0
+2025-07-21,Monday,Rainy,957,54,Masala Dosa,Regular Day,149,174,149,0
+2025-07-21,Monday,Rainy,957,49,Fried Rice,Regular Day,118,140,118,0
+2025-07-21,Monday,Rainy,957,83,Samosa,Regular Day,225,262,225,0
+2025-07-21,Monday,Rainy,957,39,Veg Sandwich,Regular Day,85,97,85,0
+2025-07-21,Monday,Rainy,957,12,Cold Coffee,Regular Day,39,58,39,0
+2025-07-22,Tuesday,Rainy,710,177,Veg Thali,Regular Day,238,221,221,17
+2025-07-22,Tuesday,Rainy,710,149,Masala Dosa,Regular Day,193,144,144,49
+2025-07-22,Tuesday,Rainy,710,118,Fried Rice,Regular Day,134,136,134,0
+2025-07-22,Tuesday,Rainy,710,225,Samosa,Regular Day,261,224,224,37
+2025-07-22,Tuesday,Rainy,710,85,Veg Sandwich,Regular Day,98,86,86,12
+2025-07-22,Tuesday,Rainy,710,39,Cold Coffee,Regular Day,45,38,38,7
+2025-07-23,Wednesday,Hot,997,221,Veg Thali,Regular Day,270,187,187,83
+2025-07-23,Wednesday,Hot,997,144,Masala Dosa,Regular Day,160,164,160,0
+2025-07-23,Wednesday,Hot,997,134,Fried Rice,Regular Day,172,138,138,34
+2025-07-23,Wednesday,Hot,997,224,Samosa,Regular Day,219,167,167,52
+2025-07-23,Wednesday,Hot,997,86,Veg Sandwich,Regular Day,123,111,111,12
+2025-07-23,Wednesday,Hot,997,38,Cold Coffee,Regular Day,150,165,150,0
+2025-07-24,Thursday,Sunny,862,187,Veg Thali,Regular Day,225,212,212,13
+2025-07-24,Thursday,Sunny,862,160,Masala Dosa,Regular Day,167,170,167,0
+2025-07-24,Thursday,Sunny,862,138,Fried Rice,Regular Day,138,136,136,2
+2025-07-24,Thursday,Sunny,862,167,Samosa,Regular Day,163,142,142,21
+2025-07-24,Thursday,Sunny,862,111,Veg Sandwich,Regular Day,144,103,103,41
+2025-07-24,Thursday,Sunny,862,150,Cold Coffee,Regular Day,152,152,152,0
+2025-07-25,Friday,Cloudy,649,212,Veg Thali,Regular Day,217,200,200,17
+2025-07-25,Friday,Cloudy,649,167,Masala Dosa,Regular Day,182,135,135,47
+2025-07-25,Friday,Cloudy,649,136,Fried Rice,Regular Day,129,112,112,17
+2025-07-25,Friday,Cloudy,649,142,Samosa,Regular Day,146,155,146,0
+2025-07-25,Friday,Cloudy,649,103,Veg Sandwich,Regular Day,105,84,84,21
+2025-07-25,Friday,Cloudy,649,152,Cold Coffee,Regular Day,127,84,84,43
+2025-07-26,Saturday,Cloudy,374,200,Veg Thali,Regular Day,146,89,89,57
+2025-07-26,Saturday,Cloudy,374,135,Masala Dosa,Regular Day,118,88,88,30
+2025-07-26,Saturday,Cloudy,374,112,Fried Rice,Regular Day,95,88,88,7
+2025-07-26,Saturday,Cloudy,374,146,Samosa,Regular Day,126,85,85,41
+2025-07-26,Saturday,Cloudy,374,84,Veg Sandwich,Regular Day,69,48,48,21
+2025-07-26,Saturday,Cloudy,374,84,Cold Coffee,Regular Day,62,32,32,30
+2025-07-27,Sunday,Cloudy,249,89,Veg Thali,Regular Day,94,80,80,14
+2025-07-27,Sunday,Cloudy,249,88,Masala Dosa,Regular Day,75,56,56,19
+2025-07-27,Sunday,Cloudy,249,88,Fried Rice,Regular Day,72,42,42,30
+2025-07-27,Sunday,Cloudy,249,85,Samosa,Regular Day,71,52,52,19
+2025-07-27,Sunday,Cloudy,249,48,Veg Sandwich,Regular Day,45,39,39,6
+2025-07-27,Sunday,Cloudy,249,32,Cold Coffee,Regular Day,40,46,40,0
+2025-07-28,Monday,Cloudy,889,80,Veg Thali,Regular Day,162,202,162,0
+2025-07-28,Monday,Cloudy,889,56,Masala Dosa,Regular Day,127,163,127,0
+2025-07-28,Monday,Cloudy,889,42,Fried Rice,Regular Day,120,120,120,0
+2025-07-28,Monday,Cloudy,889,52,Samosa,Regular Day,145,180,145,0
+2025-07-28,Monday,Cloudy,889,39,Veg Sandwich,Regular Day,92,96,92,0
+2025-07-28,Monday,Cloudy,889,40,Cold Coffee,Regular Day,92,94,92,0
+2025-07-29,Tuesday,Sunny,909,162,Veg Thali,Regular Day,221,217,217,4
+2025-07-29,Tuesday,Sunny,909,127,Masala Dosa,Regular Day,176,144,144,32
+2025-07-29,Tuesday,Sunny,909,120,Fried Rice,Regular Day,160,129,129,31
+2025-07-29,Tuesday,Sunny,909,145,Samosa,Regular Day,157,150,150,7
+2025-07-29,Tuesday,Sunny,909,92,Veg Sandwich,Regular Day,108,107,107,1
+2025-07-29,Tuesday,Sunny,909,92,Cold Coffee,Regular Day,147,132,132,15
+2025-07-30,Wednesday,Rainy,859,217,Veg Thali,Regular Day,269,225,225,44
+2025-07-30,Wednesday,Rainy,859,144,Masala Dosa,Regular Day,187,169,169,18
+2025-07-30,Wednesday,Rainy,859,129,Fried Rice,Regular Day,147,154,147,0
+2025-07-30,Wednesday,Rainy,859,150,Samosa,Regular Day,240,249,240,0
+2025-07-30,Wednesday,Rainy,859,107,Veg Sandwich,Regular Day,112,93,93,19
+2025-07-30,Wednesday,Rainy,859,132,Cold Coffee,Regular Day,92,59,59,33
+2025-07-31,Thursday,Hot,818,225,Veg Thali,Regular Day,249,189,189,60
+2025-07-31,Thursday,Hot,818,169,Masala Dosa,Regular Day,173,113,113,60
+2025-07-31,Thursday,Hot,818,147,Fried Rice,Regular Day,168,125,125,43
+2025-07-31,Thursday,Hot,818,240,Samosa,Regular Day,217,114,114,103
+2025-07-31,Thursday,Hot,818,93,Veg Sandwich,Regular Day,125,99,99,26
+2025-07-31,Thursday,Hot,818,59,Cold Coffee,Regular Day,141,141,141,0
+2025-08-01,Friday,Cloudy,733,189,Veg Thali,Regular Day,210,203,203,7
+2025-08-01,Friday,Cloudy,733,113,Masala Dosa,Regular Day,134,119,119,15
+2025-08-01,Friday,Cloudy,733,125,Fried Rice,Regular Day,149,119,119,30
+2025-08-01,Friday,Cloudy,733,114,Samosa,Regular Day,155,169,155,0
+2025-08-01,Friday,Cloudy,733,99,Veg Sandwich,Regular Day,98,86,86,12
+2025-08-01,Friday,Cloudy,733,141,Cold Coffee,Regular Day,116,83,83,33
+2025-08-02,Saturday,Rainy,338,203,Veg Thali,Regular Day,147,120,120,27
+2025-08-02,Saturday,Rainy,338,119,Masala Dosa,Regular Day,96,75,75,21
+2025-08-02,Saturday,Rainy,338,119,Fried Rice,Regular Day,98,55,55,43
+2025-08-02,Saturday,Rainy,338,155,Samosa,Regular Day,125,88,88,37
+2025-08-02,Saturday,Rainy,338,86,Veg Sandwich,Regular Day,65,39,39,26
+2025-08-02,Saturday,Rainy,338,83,Cold Coffee,Regular Day,58,41,41,17
+2025-08-03,Sunday,Sunny,233,120,Veg Thali,Regular Day,88,73,73,15
+2025-08-03,Sunday,Sunny,233,75,Masala Dosa,Regular Day,67,43,43,24
+2025-08-03,Sunday,Sunny,233,55,Fried Rice,Regular Day,61,44,44,17
+2025-08-03,Sunday,Sunny,233,88,Samosa,Regular Day,71,25,25,46
+2025-08-03,Sunday,Sunny,233,39,Veg Sandwich,Regular Day,43,35,35,8
+2025-08-03,Sunday,Sunny,233,41,Cold Coffee,Regular Day,45,31,31,14
+2025-08-04,Monday,Rainy,798,73,Veg Thali,Regular Day,187,205,187,0
+2025-08-04,Monday,Rainy,798,43,Masala Dosa,Regular Day,131,149,131,0
+2025-08-04,Monday,Rainy,798,44,Fried Rice,Regular Day,109,140,109,0
+2025-08-04,Monday,Rainy,798,25,Samosa,Regular Day,155,202,155,0
+2025-08-04,Monday,Rainy,798,35,Veg Sandwich,Regular Day,76,78,76,0
+2025-08-04,Monday,Rainy,798,31,Cold Coffee,Regular Day,44,62,44,0
+2025-08-05,Tuesday,Cloudy,912,187,Veg Thali,Regular Day,219,233,219,0
+2025-08-05,Tuesday,Cloudy,912,131,Masala Dosa,Regular Day,163,162,162,1
+2025-08-05,Tuesday,Cloudy,912,109,Fried Rice,Regular Day,158,140,140,18
+2025-08-05,Tuesday,Cloudy,912,155,Samosa,Regular Day,212,171,171,41
+2025-08-05,Tuesday,Cloudy,912,76,Veg Sandwich,Regular Day,97,105,97,0
+2025-08-05,Tuesday,Cloudy,912,44,Cold Coffee,Regular Day,86,95,86,0
+2025-08-06,Wednesday,Cold,835,219,Veg Thali,Regular Day,276,248,248,28
+2025-08-06,Wednesday,Cold,835,162,Masala Dosa,Regular Day,212,158,158,54
+2025-08-06,Wednesday,Cold,835,140,Fried Rice,Regular Day,159,140,140,19
+2025-08-06,Wednesday,Cold,835,171,Samosa,Regular Day,198,214,198,0
+2025-08-06,Wednesday,Cold,835,97,Veg Sandwich,Regular Day,115,94,94,21
+2025-08-06,Wednesday,Cold,835,86,Cold Coffee,Regular Day,76,44,44,32
+2025-08-07,Thursday,Sunny,876,,Veg Thali,Regular Day,275,227,227,48
+2025-08-07,Thursday,Sunny,876,158,Masala Dosa,Regular Day,159,164,159,0
+2025-08-07,Thursday,Sunny,876,140,Fried Rice,Regular Day,143,146,143,0
+2025-08-07,Thursday,Sunny,876,198,Samosa,Regular Day,170,125,125,45
+2025-08-07,Thursday,Sunny,876,94,Veg Sandwich,Regular Day,135,105,105,30
+2025-08-07,Thursday,Sunny,876,44,Cold Coffee,Regular Day,105,135,105,0
+2025-08-08,Friday,Cloudy,922,227,Veg Thali,Regular Day,255,223,223,32
+2025-08-08,Friday,Cloudy,922,159,Masala Dosa,Regular Day,193,169,169,24
+2025-08-08,Friday,Cloudy,922,143,Fried Rice,Regular Day,164,147,147,17
+2025-08-08,Friday,Cloudy,922,125,Samosa,Regular Day,186,199,186,0
+2025-08-08,Friday,Cloudy,922,105,Veg Sandwich,Regular Day,116,119,116,0
+2025-08-08,Friday,Cloudy,922,105,Cold Coffee,Regular Day,112,86,86,26
+2025-08-09,Saturday,Rainy,423,223,Veg Thali,Regular Day,192,117,117,75
+2025-08-09,Saturday,Rainy,423,169,Masala Dosa,Regular Day,142,89,89,53
+2025-08-09,Saturday,Rainy,423,147,Fried Rice,Regular Day,117,86,86,31
+2025-08-09,Saturday,Rainy,423,186,Samosa,Regular Day,165,94,94,71
+2025-08-09,Saturday,Rainy,423,116,Veg Sandwich,Regular Day,91,55,55,36
+2025-08-09,Saturday,Rainy,423,86,Cold Coffee,Regular Day,59,31,31,28
+2025-08-10,Sunday,Cloudy,196,117,Veg Thali,Regular Day,92,78,78,14
+2025-08-10,Sunday,Cloudy,196,89,Masala Dosa,Regular Day,69,68,68,1
+2025-08-10,Sunday,Cloudy,196,86,Fried Rice,Regular Day,77,33,33,44
+2025-08-10,Sunday,Cloudy,196,94,Samosa,Regular Day,82,60,60,22
+2025-08-10,Sunday,Cloudy,196,55,Veg Sandwich,Regular Day,47,43,43,4
+2025-08-10,Sunday,Cloudy,196,31,Cold Coffee,Regular Day,32,49,32,0
+2025-08-11,Monday,Rainy,880,78,Veg Thali,Regular Day,200,201,200,0
+2025-08-11,Monday,Rainy,880,68,Masala Dosa,Regular Day,144,187,144,0
+2025-08-11,Monday,Rainy,880,33,Fried Rice,Regular Day,108,167,108,0
+2025-08-11,Monday,Rainy,880,60,Samosa,Regular Day,195,223,195,0
+2025-08-11,Monday,Rainy,880,43,Veg Sandwich,Regular Day,86,72,72,14
+2025-08-11,Monday,Rainy,880,32,Cold Coffee,Regular Day,53,52,52,1
+2025-08-12,Tuesday,Cloudy,903,200,Veg Thali,Regular Day,225,214,214,11
+2025-08-12,Tuesday,Cloudy,903,144,Masala Dosa,Regular Day,180,156,156,24
+2025-08-12,Tuesday,Cloudy,903,108,Fried Rice,Regular Day,147,131,131,16
+2025-08-12,Tuesday,Cloudy,903,195,Samosa,Regular Day,228,175,175,53
+2025-08-12,Tuesday,Cloudy,903,72,Veg Sandwich,Regular Day,103,102,102,1
+2025-08-12,Tuesday,Cloudy,903,52,Cold Coffee,Regular Day,83,89,83,0
+2025-08-13,Wednesday,Rainy,723,214,Veg Thali,Regular Day,256,224,224,32
+2025-08-13,Wednesday,Rainy,723,156,Masala Dosa,Regular Day,168,170,168,0
+2025-08-13,Wednesday,Rainy,723,131,Fried Rice,Regular Day,167,142,142,25
+2025-08-13,Wednesday,Rainy,723,175,Samosa,Regular Day,250,228,228,22
+2025-08-13,Wednesday,Rainy,723,102,Veg Sandwich,Regular Day,95,78,78,17
+2025-08-13,Wednesday,Rainy,723,83,Cold Coffee,Regular Day,67,51,51,16
+2025-08-14,Thursday,Rainy,804,224,Veg Thali,Regular Day,236,221,221,15
+2025-08-14,Thursday,Rainy,804,168,Masala Dosa,Regular Day,201,181,181,20
+2025-08-14,Thursday,Rainy,804,142,Fried Rice,Regular Day,152,144,144,8
+2025-08-14,Thursday,Rainy,804,228,Samosa,Regular Day,278,237,237,41
+2025-08-14,Thursday,Rainy,804,78,Veg Sandwich,Regular Day,97,76,76,21
+2025-08-14,Thursday,Rainy,804,51,Cold Coffee,Regular Day,53,39,39,14
+2025-08-15,Friday,Rainy,214,221,Veg Thali,Holiday,139,56,56,83
+2025-08-15,Friday,Rainy,214,181,Masala Dosa,Holiday,104,60,60,44
+2025-08-15,Friday,Rainy,214,,Fried Rice,Holiday,87,47,47,40
+2025-08-15,Friday,Rainy,214,237,Samosa,Holiday,153,76,76,77
+2025-08-15,Friday,Rainy,214,76,Veg Sandwich,Holiday,47,21,21,26
+2025-08-15,Friday,Rainy,214,39,Cold Coffee,Holiday,28,36,28,0
+2025-08-16,Saturday,Cloudy,442,56,Veg Thali,Regular Day,87,78,78,9
+2025-08-16,Saturday,Cloudy,442,60,Masala Dosa,Regular Day,85,61,61,24
+2025-08-16,Saturday,Cloudy,442,47,Fried Rice,Regular Day,72,64,64,8
+2025-08-16,Saturday,Cloudy,442,76,Samosa,Regular Day,90,73,73,17
+2025-08-16,Saturday,Cloudy,442,21,Veg Sandwich,Regular Day,43,53,43,0
+2025-08-16,Saturday,Cloudy,442,28,Cold Coffee,Regular Day,40,49,40,0
+2025-08-17,Sunday,Cloudy,259,78,Veg Thali,Regular Day,73,73,73,0
+2025-08-17,Sunday,Cloudy,259,61,Masala Dosa,Regular Day,57,61,57,0
+2025-08-17,Sunday,Cloudy,259,64,Fried Rice,Regular Day,59,35,35,24
+2025-08-17,Sunday,Cloudy,,73,Samosa,Regular Day,68,66,66,2
+2025-08-17,Sunday,Cloudy,259,43,Veg Sandwich,Regular Day,43,31,31,12
+2025-08-17,Sunday,Cloudy,259,40,Cold Coffee,Regular Day,43,18,18,25
+2025-08-18,Monday,Hot,923,73,Veg Thali,Regular Day,185,169,169,16
+2025-08-18,Monday,Hot,923,57,Masala Dosa,Regular Day,124,117,117,7
+2025-08-18,Monday,Hot,923,35,Fried Rice,Regular Day,112,122,112,0
+2025-08-18,Monday,Hot,923,66,Samosa,Regular Day,111,133,111,0
+2025-08-18,Monday,Hot,923,31,Veg Sandwich,Regular Day,94,111,94,0
+2025-08-18,Monday,Hot,923,18,Cold Coffee,Regular Day,116,154,116,0
+2025-08-19,Tuesday,Rainy,731,169,Veg Thali,Regular Day,217,192,192,25
+2025-08-19,Tuesday,Rainy,731,117,Masala Dosa,Regular Day,161,129,129,32
+2025-08-19,Tuesday,Rainy,731,112,Fried Rice,Regular Day,145,138,138,7
+2025-08-19,Tuesday,Rainy,731,111,Samosa,Regular Day,182,203,182,0
+2025-08-19,Tuesday,Rainy,731,94,Veg Sandwich,Regular Day,112,82,82,30
+2025-08-19,Tuesday,Rainy,731,116,Cold Coffee,Regular Day,96,61,61,35
+2025-08-20,Wednesday,Cloudy,1158,192,Veg Thali,Regular Day,277,241,241,36
+2025-08-20,Wednesday,Cloudy,1158,129,Masala Dosa,Regular Day,201,185,185,16
+2025-08-20,Wednesday,Cloudy,1158,138,Fried Rice,Regular Day,181,171,171,10
+2025-08-20,Wednesday,Cloudy,1158,182,Samosa,Regular Day,214,201,201,13
+2025-08-20,Wednesday,Cloudy,1158,82,Veg Sandwich,Regular Day,130,110,110,20
+2025-08-20,Wednesday,Cloudy,1158,61,Cold Coffee,Regular Day,96,103,96,0
+2025-08-21,Thursday,Rainy,728,241,Veg Thali,Regular Day,240,197,197,43
+2025-08-21,Thursday,Rainy,728,185,Masala Dosa,Regular Day,204,142,142,62
+2025-08-21,Thursday,Rainy,728,171,Fried Rice,Regular Day,190,137,137,53
+2025-08-21,Thursday,Rainy,728,201,Samosa,Regular Day,236,244,236,0
+2025-08-21,Thursday,Rainy,728,110,Veg Sandwich,Regular Day,103,77,77,26
+2025-08-21,Thursday,Rainy,728,96,Cold Coffee,Regular Day,87,55,55,32
+2025-08-22,Friday,Rainy,541,197,Veg Thali,Regular Day,205,166,166,39
+2025-08-22,Friday,Rainy,541,142,Masala Dosa,Regular Day,147,122,122,25
+2025-08-22,Friday,Rainy,541,137,Fried Rice,Regular Day,150,117,117,33
+2025-08-22,Friday,Rainy,541,236,Samosa,Regular Day,208,163,163,45
+2025-08-22,Friday,Rainy,541,77,Veg Sandwich,Regular Day,82,56,56,26
+2025-08-22,Friday,Rainy,541,55,Cold Coffee,Regular Day,54,49,49,5
+2025-08-23,Saturday,Rainy,374,166,Veg Thali,Regular Day,129,94,94,35
+2025-08-23,Saturday,Rainy,374,122,Masala Dosa,Regular Day,113,79,79,34
+2025-08-23,Saturday,Rainy,374,117,Fried Rice,Regular Day,113,67,67,46
+2025-08-23,Saturday,Rainy,374,163,Samosa,Regular Day,156,104,104,52
+2025-08-23,Saturday,Rainy,374,56,Veg Sandwich,Regular Day,56,35,35,21
+2025-08-23,Saturday,Rainy,374,49,Cold Coffee,Regular Day,39,27,27,12
+2025-08-24,Sunday,Cloudy,230,94,Veg Thali,Regular Day,95,68,68,27
+2025-08-24,Sunday,Cloudy,230,79,Masala Dosa,Regular Day,74,64,64,10
+2025-08-24,Sunday,Cloudy,230,67,Fried Rice,Regular Day,60,46,46,14
+2025-08-24,Sunday,Cloudy,230,104,Samosa,Regular Day,95,77,77,18
+2025-08-24,Sunday,Cloudy,230,35,Veg Sandwich,Regular Day,42,28,28,14
+2025-08-24,Sunday,Cloudy,230,27,Cold Coffee,Regular Day,33,27,27,6
+2025-08-25,Monday,Hot,1014,68,Veg Thali,Regular Day,164,203,164,0
+2025-08-25,Monday,Hot,1014,64,Masala Dosa,Regular Day,131,130,130,1
+2025-08-25,Monday,Hot,1014,46,Fried Rice,Regular Day,103,137,103,0
+2025-08-25,Monday,Hot,1014,77,Samosa,Regular Day,134,140,134,0
+2025-08-25,Monday,Hot,1014,28,Veg Sandwich,Regular Day,104,114,104,0
+2025-08-25,Monday,Hot,1014,27,Cold Coffee,Regular Day,133,176,133,0
+2025-08-26,Tuesday,Rainy,839,164,Veg Thali,Regular Day,211,237,211,0
+2025-08-26,Tuesday,Rainy,839,130,Masala Dosa,Regular Day,187,168,168,19
+2025-08-26,Tuesday,Rainy,839,103,Fried Rice,Regular Day,158,142,142,16
+2025-08-26,Tuesday,Rainy,839,134,Samosa,Regular Day,222,225,222,0
+2025-08-26,Tuesday,Rainy,839,104,Veg Sandwich,Regular Day,119,82,82,37
+2025-08-26,Tuesday,Rainy,839,133,Cold Coffee,Regular Day,88,74,74,14
+2025-08-27,Wednesday,Cloudy,469,211,Veg Thali,Festival,225,142,142,83
+2025-08-27,Wednesday,Cloudy,469,168,Masala Dosa,Festival,146,97,97,49
+2025-08-27,Wednesday,Cloudy,469,142,Fried Rice,Festival,136,85,85,51
+2025-08-27,Wednesday,Cloudy,469,222,Samosa,Festival,190,144,144,46
+2025-08-27,Wednesday,Cloudy,469,82,Veg Sandwich,Festival,84,66,66,18
+2025-08-27,Wednesday,Cloudy,469,74,Cold Coffee,Festival,83,56,56,27
+2025-08-28,Thursday,Rainy,795,142,Veg Thali,Regular Day,226,187,187,39
+2025-08-28,Thursday,Rainy,795,97,Masala Dosa,Regular Day,148,163,148,0
+2025-08-28,Thursday,Rainy,795,85,Fried Rice,Regular Day,144,129,129,15
+2025-08-28,Thursday,Rainy,795,144,Samosa,Regular Day,188,214,188,0
+2025-08-28,Thursday,Rainy,795,66,Veg Sandwich,Regular Day,79,65,65,14
+2025-08-28,Thursday,Rainy,795,56,Cold Coffee,Regular Day,67,34,34,33
+2025-08-29,Friday,Cloudy,696,187,Veg Thali,Regular Day,213,174,174,39
+2025-08-29,Friday,Cloudy,696,148,Masala Dosa,Regular Day,171,133,133,38
+2025-08-29,Friday,Cloudy,696,129,Fried Rice,Regular Day,153,102,102,51
+2025-08-29,Friday,Cloudy,696,188,Samosa,Regular Day,167,163,163,4
+2025-08-29,Friday,Cloudy,696,65,Veg Sandwich,Regular Day,87,85,85,2
+2025-08-29,Friday,Cloudy,696,34,Cold Coffee,Regular Day,61,63,61,0
+2025-08-30,Saturday,Cloudy,324,174,Veg Thali,Regular Day,128,85,85,43
+2025-08-30,Saturday,Cloudy,324,133,Masala Dosa,Regular Day,112,94,94,18
+2025-08-30,Saturday,Cloudy,324,102,Fried Rice,Regular Day,82,71,71,11
+2025-08-30,Saturday,Cloudy,324,163,Samosa,Regular Day,124,90,90,34
+2025-08-30,Saturday,Cloudy,324,85,Veg Sandwich,Regular Day,66,44,44,22
+2025-08-30,Saturday,Cloudy,324,,Cold Coffee,Regular Day,60,42,42,18
+2025-08-31,Sunday,Sunny,277,85,Veg Thali,Regular Day,84,66,66,18
+2025-08-31,Sunday,Sunny,277,94,Masala Dosa,Regular Day,78,53,53,25
+2025-08-31,Sunday,Sunny,277,71,Fried Rice,Regular Day,64,36,36,28
+2025-08-31,Sunday,Sunny,277,90,Samosa,Regular Day,71,44,44,27
+2025-08-31,Sunday,Sunny,277,44,Veg Sandwich,Regular Day,45,40,40,5
+2025-08-31,Sunday,Sunny,277,42,Cold Coffee,Regular Day,51,40,40,11
+2025-09-01,Monday,Rainy,791,,Veg Thali,Regular Day,166,194,166,0
+2025-09-01,Monday,Rainy,791,53,Masala Dosa,Regular Day,129,171,129,0
+2025-09-01,Monday,Rainy,791,36,Fried Rice,Regular Day,117,132,117,0
+2025-09-01,Monday,Rainy,791,44,Samosa,Regular Day,149,197,149,0
+2025-09-01,Monday,Rainy,791,40,Veg Sandwich,Regular Day,79,68,68,11
+2025-09-01,Monday,Rainy,791,40,Cold Coffee,Regular Day,50,27,27,23
+2025-09-02,Tuesday,Sunny,898,166,Veg Thali,Regular Day,229,201,201,28
+2025-09-02,Tuesday,Sunny,898,129,Masala Dosa,Regular Day,168,144,144,24
+2025-09-02,Tuesday,Sunny,898,117,Fried Rice,Regular Day,154,128,128,26
+2025-09-02,Tuesday,Sunny,898,149,Samosa,Regular Day,185,134,134,51
+2025-09-02,Tuesday,Sunny,898,68,Veg Sandwich,Regular Day,114,96,96,18
+2025-09-02,Tuesday,Sunny,898,27,Cold Coffee,Regular Day,97,106,97,0
+2025-09-03,Wednesday,Rainy,675,201,Veg Thali,Regular Day,218,192,192,26
+2025-09-03,Wednesday,Rainy,675,144,Masala Dosa,Regular Day,157,154,154,3
+2025-09-03,Wednesday,Rainy,675,128,Fried Rice,Regular Day,154,128,128,26
+2025-09-03,Wednesday,Rainy,675,134,Samosa,Regular Day,218,216,216,2
+2025-09-03,Wednesday,Rainy,675,96,Veg Sandwich,Regular Day,108,79,79,29
+2025-09-03,Wednesday,Rainy,675,97,Cold Coffee,Regular Day,78,52,52,26
+2025-09-04,Thursday,Sunny,1026,192,Veg Thali,Regular Day,222,229,222,0
+2025-09-04,Thursday,Sunny,1026,154,Masala Dosa,Regular Day,205,154,154,51
+2025-09-04,Thursday,Sunny,1026,128,Fried Rice,Regular Day,175,162,162,13
+2025-09-04,Thursday,Sunny,1026,216,Samosa,Regular Day,223,202,202,21
+2025-09-04,Thursday,Sunny,1026,79,Veg Sandwich,Regular Day,131,139,131,0
+2025-09-04,Thursday,Sunny,1026,52,Cold Coffee,Regular Day,118,132,118,0
+2025-09-05,Friday,Sunny,1185,222,Veg Thali,Campus Event,312,310,310,2
+2025-09-05,Friday,Sunny,1185,154,Masala Dosa,Campus Event,228,208,208,20
+2025-09-05,Friday,Sunny,1185,162,Fried Rice,Campus Event,231,183,183,48
+2025-09-05,Friday,Sunny,1185,202,Samosa,Campus Event,227,231,227,0
+2025-09-05,Friday,Sunny,1185,131,Veg Sandwich,Campus Event,157,163,157,0
+2025-09-05,Friday,Sunny,1185,118,Cold Coffee,Campus Event,210,204,204,6
+2025-09-06,Saturday,Rainy,317,310,Veg Thali,Regular Day,199,131,131,68
+2025-09-06,Saturday,Rainy,317,208,Masala Dosa,Regular Day,148,70,70,78
+2025-09-06,Saturday,Rainy,317,183,Fried Rice,Regular Day,126,93,93,33
+2025-09-06,Saturday,Rainy,317,227,Samosa,Regular Day,169,136,136,33
+2025-09-06,Saturday,Rainy,317,157,Veg Sandwich,Regular Day,93,65,65,28
+2025-09-06,Saturday,Rainy,317,204,Cold Coffee,Regular Day,115,59,59,56
+2025-09-07,Sunday,Cloudy,265,131,Veg Thali,Regular Day,106,43,43,63
+2025-09-07,Sunday,Cloudy,265,70,Masala Dosa,Regular Day,69,56,56,13
+2025-09-07,Sunday,Cloudy,265,93,Fried Rice,Regular Day,69,46,46,23
+2025-09-07,Sunday,Cloudy,265,136,Samosa,Regular Day,116,55,55,61
+2025-09-07,Sunday,Cloudy,265,65,Veg Sandwich,Regular Day,49,38,38,11
+2025-09-07,Sunday,Cloudy,265,59,Cold Coffee,Regular Day,56,29,29,27
+2025-09-08,Monday,Sunny,989,43,Veg Thali,Regular Day,175,229,175,0
+2025-09-08,Monday,Sunny,989,56,Masala Dosa,Regular Day,152,162,152,0
+2025-09-08,Monday,Sunny,989,46,Fried Rice,Regular Day,112,130,112,0
+2025-09-08,Monday,Sunny,989,55,Samosa,Regular Day,121,164,121,0
+2025-09-08,Monday,Sunny,989,38,Veg Sandwich,Regular Day,106,119,106,0
+2025-09-08,Monday,Sunny,989,29,Cold Coffee,Regular Day,115,125,115,0
+2025-09-09,Tuesday,Cloudy,1017,175,Veg Thali,Regular Day,225,235,225,0
+2025-09-09,Tuesday,Cloudy,1017,152,Masala Dosa,Regular Day,168,181,168,0
+2025-09-09,Tuesday,Cloudy,1017,112,Fried Rice,Regular Day,168,158,158,10
+2025-09-09,Tuesday,Cloudy,1017,121,Samosa,Regular Day,204,194,194,10
+2025-09-09,Tuesday,Cloudy,1017,106,Veg Sandwich,Regular Day,126,121,121,5
+2025-09-09,Tuesday,Cloudy,1017,115,Cold Coffee,Regular Day,111,120,111,0
+2025-09-10,Wednesday,Sunny,1015,225,Veg Thali,Regular Day,249,243,243,6
+2025-09-10,Wednesday,Sunny,1015,168,Masala Dosa,Regular Day,178,174,174,4
+2025-09-10,Wednesday,Sunny,1015,158,Fried Rice,Regular Day,157,152,152,5
+2025-09-10,Wednesday,Sunny,1015,194,Samosa,Regular Day,218,171,171,47
+2025-09-10,Wednesday,Sunny,1015,121,Veg Sandwich,Regular Day,133,127,127,6
+2025-09-10,Wednesday,Sunny,1015,111,Cold Coffee,Regular Day,137,155,137,0
+2025-09-11,Thursday,Cloudy,781,243,Veg Thali,Regular Day,249,204,204,45
+2025-09-11,Thursday,Cloudy,781,174,Masala Dosa,Regular Day,164,152,152,12
+2025-09-11,Thursday,Cloudy,781,152,Fried Rice,Regular Day,162,121,121,41
+2025-09-11,Thursday,Cloudy,781,171,Samosa,Regular Day,205,175,175,30
+2025-09-11,Thursday,Cloudy,781,127,Veg Sandwich,Regular Day,141,102,102,39
+2025-09-11,Thursday,Cloudy,781,137,Cold Coffee,Regular Day,140,84,84,56
+2025-09-12,Friday,Rainy,718,204,Veg Thali,Regular Day,223,176,176,47
+2025-09-12,Friday,Rainy,718,152,Masala Dosa,Regular Day,188,158,158,30
+2025-09-12,Friday,Rainy,718,121,Fried Rice,Regular Day,149,131,131,18
+2025-09-12,Friday,Rainy,718,175,Samosa,Regular Day,189,198,189,0
+2025-09-12,Friday,Rainy,718,102,Veg Sandwich,Regular Day,102,76,76,26
+2025-09-12,Friday,Rainy,718,84,Cold Coffee,Regular Day,67,63,63,4
+2025-09-13,Saturday,Cold,360,176,Veg Thali,Regular Day,150,101,101,49
+2025-09-13,Saturday,Cold,360,158,Masala Dosa,Regular Day,138,99,99,39
+2025-09-13,Saturday,Cold,360,131,Fried Rice,Regular Day,112,82,82,30
+2025-09-13,Saturday,Cold,360,189,Samosa,Regular Day,137,102,102,35
+2025-09-13,Saturday,Cold,360,76,Veg Sandwich,Regular Day,62,30,30,32
+2025-09-13,Saturday,Cold,360,63,Cold Coffee,Regular Day,44,27,27,17
+2025-09-14,Sunday,Rainy,268,101,Veg Thali,Regular Day,93,57,57,36
+2025-09-14,Sunday,Rainy,268,99,Masala Dosa,Regular Day,82,74,74,8
+2025-09-14,Sunday,Rainy,268,82,Fried Rice,Regular Day,80,58,58,22
+2025-09-14,Sunday,Rainy,268,102,Samosa,Regular Day,89,77,77,12
+2025-09-14,Sunday,Rainy,268,30,Veg Sandwich,Regular Day,36,39,36,0
+2025-09-14,Sunday,Rainy,268,27,Cold Coffee,Regular Day,25,28,25,0
+2025-09-15,Monday,Cloudy,868,57,Veg Thali,Regular Day,155,196,155,0
+2025-09-15,Monday,Cloudy,868,74,Masala Dosa,Regular Day,150,140,140,10
+2025-09-15,Monday,Cloudy,868,58,Fried Rice,Regular Day,134,144,134,0
+2025-09-15,Monday,Cloudy,868,77,Samosa,Regular Day,161,167,161,0
+2025-09-15,Monday,Cloudy,868,36,Veg Sandwich,Regular Day,86,78,78,8
+2025-09-15,Monday,Cloudy,868,25,Cold Coffee,Regular Day,78,82,78,0
+2025-09-16,Tuesday,Rainy,742,155,Veg Thali,Regular Day,224,210,210,14
+2025-09-16,Tuesday,Rainy,742,140,Masala Dosa,Regular Day,177,149,149,28
+2025-09-16,Tuesday,Rainy,742,134,Fried Rice,Regular Day,178,147,147,31
+2025-09-16,Tuesday,Rainy,742,161,Samosa,Regular Day,233,184,184,49
+2025-09-16,Tuesday,Rainy,742,78,Veg Sandwich,Regular Day,82,72,72,10
+2025-09-16,Tuesday,Rainy,742,78,Cold Coffee,Regular Day,77,42,42,35
+2025-09-17,Wednesday,Sunny,890,210,Veg Thali,Regular Day,258,229,229,29
+2025-09-17,Wednesday,Sunny,890,149,Masala Dosa,Regular Day,154,151,151,3
+2025-09-17,Wednesday,Sunny,890,147,Fried Rice,Regular Day,180,149,149,31
+2025-09-17,Wednesday,Sunny,890,184,Samosa,Regular Day,173,148,148,25
+2025-09-17,Wednesday,Sunny,890,72,Veg Sandwich,Regular Day,117,107,107,10
+2025-09-17,Wednesday,Sunny,890,42,Cold Coffee,Regular Day,103,142,103,0
+2025-09-18,Thursday,Rainy,802,229,Veg Thali,Regular Day,270,204,204,66
+2025-09-18,Thursday,Rainy,802,151,Masala Dosa,Regular Day,186,178,178,8
+2025-09-18,Thursday,Rainy,802,149,Fried Rice,Regular Day,156,149,149,7
+2025-09-18,Thursday,Rainy,802,148,Samosa,Regular Day,221,217,217,4
+2025-09-18,Thursday,Rainy,802,107,Veg Sandwich,Regular Day,114,84,84,30
+2025-09-18,Thursday,Rainy,802,103,Cold Coffee,Regular Day,83,49,49,34
+2025-09-19,Friday,Rainy,902,204,Veg Thali,Campus Event,281,305,281,0
+2025-09-19,Friday,Rainy,902,178,Masala Dosa,Campus Event,232,213,213,19
+2025-09-19,Friday,Rainy,902,149,Fried Rice,Campus Event,210,206,206,4
+2025-09-19,Friday,Rainy,902,217,Samosa,Campus Event,303,304,303,0
+2025-09-19,Friday,Rainy,902,84,Veg Sandwich,Campus Event,102,111,102,0
+2025-09-19,Friday,Rainy,902,49,Cold Coffee,Campus Event,61,61,61,0
+2025-09-20,Saturday,Rainy,991,281,Veg Thali,Campus Event,248,240,240,8
+2025-09-20,Saturday,Rainy,991,213,Masala Dosa,Campus Event,212,180,180,32
+2025-09-20,Saturday,Rainy,991,206,Fried Rice,Campus Event,214,149,149,65
+2025-09-20,Saturday,Rainy,991,303,Samosa,Campus Event,305,207,207,98
+2025-09-20,Saturday,Rainy,991,102,Veg Sandwich,Campus Event,93,100,93,0
+2025-09-20,Saturday,Rainy,991,61,Cold Coffee,Campus Event,57,63,57,0
+2025-09-21,Sunday,Hot,300,240,Veg Thali,Regular Day,168,73,73,95
+2025-09-21,Sunday,Hot,300,180,Masala Dosa,Regular Day,107,62,62,45
+2025-09-21,Sunday,Hot,300,149,Fried Rice,Regular Day,98,59,59,39
+2025-09-21,Sunday,Hot,300,207,Samosa,Regular Day,141,73,73,68
+2025-09-21,Sunday,Hot,300,93,Veg Sandwich,Regular Day,81,36,36,45
+2025-09-21,Sunday,Hot,300,57,Cold Coffee,Regular Day,62,75,62,0
+2025-09-22,Monday,Cloudy,1006,73,Veg Thali,Regular Day,184,208,184,0
+2025-09-22,Monday,Cloudy,1006,62,Masala Dosa,Regular Day,140,160,140,0
+2025-09-22,Monday,Cloudy,1006,59,Fried Rice,Regular Day,133,142,133,0
+2025-09-22,Monday,Cloudy,1006,73,Samosa,Regular Day,151,196,151,0
+2025-09-22,Monday,Cloudy,1006,36,Veg Sandwich,Regular Day,93,91,91,2
+2025-09-22,Monday,Cloudy,1006,62,Cold Coffee,Regular Day,106,101,101,5
+2025-09-23,Tuesday,Sunny,915,184,Veg Thali,Regular Day,212,206,206,6
+2025-09-23,Tuesday,Sunny,915,140,Masala Dosa,Regular Day,181,158,158,23
+2025-09-23,Tuesday,Sunny,915,133,Fried Rice,Regular Day,164,151,151,13
+2025-09-23,Tuesday,Sunny,915,151,Samosa,Regular Day,173,166,166,7
+2025-09-23,Tuesday,Sunny,915,91,Veg Sandwich,Regular Day,130,125,125,5
+2025-09-23,Tuesday,Sunny,915,101,Cold Coffee,Regular Day,155,134,134,21
+2025-09-24,Wednesday,Cloudy,819,206,Veg Thali,Regular Day,260,200,200,60
+2025-09-24,Wednesday,Cloudy,819,158,Masala Dosa,Regular Day,185,144,144,41
+2025-09-24,Wednesday,Cloudy,819,151,Fried Rice,Regular Day,164,142,142,22
+2025-09-24,Wednesday,Cloudy,819,166,Samosa,Regular Day,186,183,183,3
+2025-09-24,Wednesday,Cloudy,819,125,Veg Sandwich,Regular Day,132,107,107,25
+2025-09-24,Wednesday,Cloudy,819,134,Cold Coffee,Regular Day,122,103,103,19
+2025-09-25,Thursday,Rainy,864,200,Veg Thali,Regular Day,266,233,233,33
+2025-09-25,Thursday,Rainy,864,144,Masala Dosa,Regular Day,185,180,180,5
+2025-09-25,Thursday,,864,142,Fried Rice,Regular Day,170,141,141,29
+2025-09-25,Thursday,Rainy,864,183,Samosa,Regular Day,262,205,205,57
+2025-09-25,Thursday,Rainy,864,107,Veg Sandwich,Regular Day,111,86,86,25
+2025-09-25,Thursday,Rainy,864,103,Cold Coffee,Regular Day,81,64,64,17
+2025-09-26,Friday,Cloudy,719,233,Veg Thali,Regular Day,209,192,192,17
+2025-09-26,Friday,Cloudy,719,180,Masala Dosa,Regular Day,192,141,141,51
+2025-09-26,Friday,Cloudy,719,141,Fried Rice,Regular Day,147,111,111,36
+2025-09-26,Friday,Cloudy,719,205,Samosa,Regular Day,182,179,179,3
+2025-09-26,Friday,Cloudy,719,86,Veg Sandwich,Regular Day,100,88,88,12
+2025-09-26,Friday,Cloudy,719,64,Cold Coffee,Regular Day,83,87,83,0
+2025-09-27,Saturday,Rainy,346,192,Veg Thali,Regular Day,146,111,111,35
+2025-09-27,Saturday,Rainy,346,141,Masala Dosa,Regular Day,124,68,68,56
+2025-09-27,Saturday,Rainy,346,111,Fried Rice,Regular Day,86,59,59,27
+2025-09-27,Saturday,Rainy,346,179,Samosa,Regular Day,140,123,123,17
+2025-09-27,Saturday,Rainy,346,88,Veg Sandwich,Regular Day,72,49,49,23
+2025-09-27,Saturday,Rainy,346,83,Cold Coffee,Regular Day,61,18,18,43
+2025-09-28,Sunday,Rainy,161,111,Veg Thali,Regular Day,106,77,77,29
+2025-09-28,Sunday,Rainy,161,68,Masala Dosa,Regular Day,72,63,63,9
+2025-09-28,Sunday,Rainy,161,59,Fried Rice,Regular Day,64,35,35,29
+2025-09-28,Sunday,Rainy,161,123,Samosa,Regular Day,98,86,86,12
+2025-09-28,Sunday,Rainy,161,49,Veg Sandwich,Regular Day,44,18,18,26
+2025-09-28,Sunday,Rainy,161,18,Cold Coffee,Regular Day,19,28,19,0
+2025-09-29,Monday,Sunny,932,77,Veg Thali,Exam Week,202,208,202,0
+2025-09-29,Monday,Sunny,932,63,Masala Dosa,Exam Week,142,156,142,0
+2025-09-29,Monday,Sunny,932,35,Fried Rice,Exam Week,118,135,118,0
+2025-09-29,Monday,Sunny,932,86,Samosa,Exam Week,188,191,188,0
+2025-09-29,Monday,Sunny,932,18,Veg Sandwich,Exam Week,107,138,107,0
+2025-09-29,Monday,Sunny,932,19,Cold Coffee,Exam Week,112,158,112,0
+2025-09-30,Tuesday,Sunny,978,202,Veg Thali,Exam Week,285,269,269,16
+2025-09-30,Tuesday,Sunny,978,142,Masala Dosa,Exam Week,204,186,186,18
+2025-09-30,Tuesday,Sunny,978,118,Fried Rice,Exam Week,175,165,165,10
+2025-09-30,Tuesday,Sunny,978,188,Samosa,Exam Week,201,204,201,0
+2025-09-30,Tuesday,Sunny,978,107,Veg Sandwich,Exam Week,166,141,141,25
+2025-09-30,Tuesday,Sunny,978,112,Cold Coffee,Exam Week,184,176,176,8
+2025-10-01,Wednesday,Hot,928,269,Veg Thali,Exam Week,291,247,247,44
+2025-10-01,Wednesday,Hot,928,186,Masala Dosa,Exam Week,183,161,161,22
+2025-10-01,Wednesday,Hot,928,165,Fried Rice,Exam Week,187,158,158,29
+2025-10-01,Wednesday,Hot,928,201,Samosa,Exam Week,199,160,160,39
+2025-10-01,Wednesday,Hot,928,141,Veg Sandwich,Exam Week,188,158,158,30
+2025-10-01,Wednesday,Hot,928,176,Cold Coffee,Exam Week,221,191,191,30
+2025-10-02,Thursday,Cold,237,247,Veg Thali,Holiday,151,94,94,57
+2025-10-02,Thursday,Cold,237,161,Masala Dosa,Holiday,104,57,57,47
+2025-10-02,Thursday,Cold,237,158,Fried Rice,Holiday,112,36,36,76
+2025-10-02,Thursday,Cold,237,160,Samosa,Holiday,120,62,62,58
+2025-10-02,Thursday,Cold,237,158,Veg Sandwich,Holiday,99,44,44,55
+2025-10-02,Thursday,Cold,237,191,Cold Coffee,Holiday,112,40,40,72
+2025-10-03,Friday,Cloudy,1048,94,Veg Thali,Exam Week,226,249,226,0
+2025-10-03,Friday,Cloudy,1048,57,Masala Dosa,Exam Week,138,162,138,0
+2025-10-03,Friday,Cloudy,1048,36,Fried Rice,Exam Week,137,163,137,0
+2025-10-03,Friday,Cloudy,1048,62,Samosa,Exam Week,201,225,201,0
+2025-10-03,Friday,Cloudy,1048,44,Veg Sandwich,Exam Week,105,133,105,0
+2025-10-03,Friday,Cloudy,1048,40,Cold Coffee,Exam Week,89,104,89,0
+2025-10-04,Saturday,Sunny,578,226,Veg Thali,Exam Week,209,120,120,89
+2025-10-04,Saturday,Sunny,578,138,Masala Dosa,Exam Week,123,96,96,27
+2025-10-04,Saturday,Sunny,578,137,Fried Rice,Exam Week,129,109,109,20
+2025-10-04,Saturday,Sunny,578,201,Samosa,Exam Week,164,115,115,49
+2025-10-04,Saturday,Sunny,578,105,Veg Sandwich,Exam Week,94,76,76,18
+2025-10-04,Saturday,Sunny,578,89,Cold Coffee,Exam Week,111,84,84,27
+2025-10-05,Sunday,Cloudy,625,120,Veg Thali,Exam Week,127,128,127,0
+2025-10-05,Sunday,Cloudy,625,96,Masala Dosa,Exam Week,99,94,94,5
+2025-10-05,Sunday,Cloudy,625,109,Fried Rice,Exam Week,112,79,79,33
+2025-10-05,Sunday,Cloudy,625,115,Samosa,Exam Week,124,82,82,42
+2025-10-05,Sunday,Cloudy,625,76,Veg Sandwich,Exam Week,71,59,59,12
+2025-10-05,Sunday,Cloudy,625,84,Cold Coffee,Exam Week,72,62,62,10
+2025-10-06,Monday,Sunny,998,127,Veg Thali,Exam Week,211,252,211,0
+2025-10-06,Monday,Sunny,998,94,Masala Dosa,Exam Week,184,162,162,22
+2025-10-06,Monday,Sunny,998,79,Fried Rice,Exam Week,150,154,150,0
+2025-10-06,Monday,Sunny,998,82,Samosa,Exam Week,162,192,162,0
+2025-10-06,Monday,Sunny,998,59,Veg Sandwich,Exam Week,137,149,137,0
+2025-10-06,Monday,Sunny,998,62,Cold Coffee,Exam Week,142,180,142,0
+2025-10-07,Tuesday,Sunny,925,211,Veg Thali,Exam Week,293,237,237,56
+2025-10-07,Tuesday,Sunny,925,162,Masala Dosa,Exam Week,193,185,185,8
+2025-10-07,Tuesday,Sunny,925,150,Fried Rice,Exam Week,198,160,160,38
+2025-10-07,Tuesday,Sunny,925,162,Samosa,Exam Week,202,176,176,26
+2025-10-07,Tuesday,Sunny,925,137,Veg Sandwich,Exam Week,171,141,141,30
+2025-10-07,Tuesday,Sunny,925,142,Cold Coffee,Exam Week,161,178,161,0
+2025-10-08,Wednesday,Hot,881,237,Veg Thali,Exam Week,275,220,220,55
+2025-10-08,Wednesday,Hot,881,185,Masala Dosa,Exam Week,201,139,139,62
+2025-10-08,Wednesday,Hot,881,160,Fried Rice,Exam Week,173,140,140,33
+2025-10-08,Wednesday,Hot,881,176,Samosa,Exam Week,208,174,174,34
+2025-10-08,Wednesday,Hot,881,141,Veg Sandwich,Exam Week,170,157,157,13
+2025-10-08,Wednesday,Hot,881,161,Cold Coffee,Exam Week,226,221,221,5
+2025-10-09,Thursday,Cloudy,905,220,Veg Thali,Regular Day,268,217,217,51
+2025-10-09,Thursday,Cloudy,905,139,Masala Dosa,Regular Day,153,148,148,5
+2025-10-09,Thursday,Cloudy,905,140,Fried Rice,Regular Day,151,144,144,7
+2025-10-09,Thursday,Cloudy,905,174,Samosa,Regular Day,204,216,204,0
+2025-10-09,Thursday,Cloudy,905,157,Veg Sandwich,Regular Day,169,120,120,49
+2025-10-09,Thursday,Cloudy,905,221,Cold Coffee,Regular Day,184,107,107,77
+2025-10-10,Friday,Sunny,805,217,Veg Thali,Regular Day,250,179,179,71
+2025-10-10,Friday,Sunny,805,148,Masala Dosa,Regular Day,154,151,151,3
+2025-10-10,Friday,Sunny,805,144,Fried Rice,Regular Day,165,130,130,35
+2025-10-10,Friday,Sunny,805,204,Samosa,Regular Day,197,154,154,43
+2025-10-10,Friday,Sunny,805,120,Veg Sandwich,Regular Day,142,109,109,33
+2025-10-10,Friday,Sunny,805,107,Cold Coffee,Regular Day,130,111,111,19
+2025-10-11,Saturday,Cloudy,500,179,Veg Thali,Regular Day,163,102,102,61
+2025-10-11,Saturday,Cloudy,500,151,Masala Dosa,Regular Day,130,88,88,42
+2025-10-11,Saturday,Cloudy,500,130,Fried Rice,Regular Day,118,71,71,47
+2025-10-11,Saturday,Cloudy,500,154,Samosa,Regular Day,116,82,82,34
+2025-10-11,Saturday,Cloudy,500,109,Veg Sandwich,Regular Day,91,55,55,36
+2025-10-11,Saturday,Cloudy,500,111,Cold Coffee,Regular Day,85,52,52,33
+2025-10-12,Sunday,Cloudy,334,102,Veg Thali,Regular Day,106,75,75,31
+2025-10-12,Sunday,Cloudy,334,88,Masala Dosa,Regular Day,79,66,66,13
+2025-10-12,Sunday,Cloudy,334,71,Fried Rice,Regular Day,76,61,61,15
+2025-10-12,Sunday,Cloudy,334,82,Samosa,Regular Day,89,66,66,23
+2025-10-12,Sunday,Cloudy,334,55,Veg Sandwich,Regular Day,50,49,49,1
+2025-10-12,Sunday,Cloudy,334,52,Cold Coffee,Regular Day,53,44,44,9
+2025-10-13,Monday,Cloudy,970,75,Veg Thali,Regular Day,195,215,195,0
+2025-10-13,Monday,Cloudy,970,66,Masala Dosa,Regular Day,129,160,129,0
+2025-10-13,Monday,Cloudy,970,61,Fried Rice,Regular Day,140,139,139,1
+2025-10-13,Monday,Cloudy,970,66,Samosa,Regular Day,163,174,163,0
+2025-10-13,Monday,Cloudy,970,49,Veg Sandwich,Regular Day,104,113,104,0
+2025-10-13,Monday,Cloudy,970,44,Cold Coffee,Regular Day,87,87,87,0
+2025-10-14,Tuesday,Hot,711,195,Veg Thali,Regular Day,214,161,161,53
+2025-10-14,Tuesday,Hot,711,129,Masala Dosa,Regular Day,131,117,117,14
+2025-10-14,Tuesday,Hot,711,139,Fried Rice,Regular Day,140,124,124,16
+2025-10-14,Tuesday,Hot,711,163,Samosa,Regular Day,150,139,139,11
+2025-10-14,Tuesday,Hot,711,104,Veg Sandwich,Regular Day,115,99,99,16
+2025-10-14,Tuesday,Hot,711,87,Cold Coffee,Regular Day,135,134,134,1
+2025-10-15,Wednesday,Cold,860,161,Veg Thali,Regular Day,231,258,231,0
+2025-10-15,Wednesday,Cold,860,117,Masala Dosa,Regular Day,168,181,168,0
+2025-10-15,Wednesday,Cold,860,124,Fried Rice,Regular Day,182,167,167,15
+2025-10-15,Wednesday,Cold,860,139,Samosa,Regular Day,213,199,199,14
+2025-10-15,Wednesday,Cold,860,99,Veg Sandwich,Regular Day,122,96,96,26
+2025-10-15,Wednesday,Cold,860,134,Cold Coffee,Regular Day,87,54,54,33
+2025-10-16,Thursday,Cloudy,954,231,Veg Thali,Regular Day,274,251,251,23
+2025-10-16,Thursday,Cloudy,954,168,Masala Dosa,Regular Day,211,153,153,58
+2025-10-16,Thursday,Cloudy,954,167,Fried Rice,Regular Day,181,139,139,42
+2025-10-16,Thursday,Cloudy,954,199,Samosa,Regular Day,199,175,175,24
+2025-10-16,Thursday,Cloudy,954,96,Veg Sandwich,Regular Day,131,111,111,20
+2025-10-16,Thursday,Cloudy,954,54,Cold Coffee,Regular Day,81,99,81,0
+2025-10-17,Friday,Cloudy,728,251,Veg Thali,Regular Day,245,211,211,34
+2025-10-17,Friday,Cloudy,728,153,Masala Dosa,Regular Day,154,131,131,23
+2025-10-17,Friday,Cloudy,728,139,Fried Rice,Regular Day,165,118,118,47
+2025-10-17,Friday,Cloudy,728,175,Samosa,Regular Day,196,154,154,42
+2025-10-17,Friday,Cloudy,728,111,Veg Sandwich,Regular Day,124,82,82,42
+2025-10-17,Friday,Cloudy,728,81,Cold Coffee,Regular Day,95,104,95,0
+2025-10-18,Saturday,Sunny,508,211,Veg Thali,Regular Day,183,108,108,75
+2025-10-18,Saturday,Sunny,508,131,Masala Dosa,Regular Day,122,74,74,48
+2025-10-18,Saturday,Sunny,508,118,Fried Rice,Regular Day,113,68,68,45
+2025-10-18,Saturday,Sunny,508,154,Samosa,Regular Day,118,75,75,43
+2025-10-18,Saturday,Sunny,508,82,Veg Sandwich,Regular Day,69,59,59,10
+2025-10-18,Saturday,Sunny,508,95,Cold Coffee,Regular Day,84,70,70,14
+2025-10-19,Sunday,Sunny,235,108,Veg Thali,Regular Day,91,90,90,1
+2025-10-19,Sunday,Sunny,235,74,Masala Dosa,Regular Day,75,75,75,0
+2025-10-19,Sunday,Sunny,235,68,Fried Rice,Regular Day,58,38,38,20
+2025-10-19,Sunday,Sunny,235,75,Samosa,Regular Day,60,39,39,21
+2025-10-19,Sunday,Sunny,235,59,Veg Sandwich,Regular Day,50,30,30,20
+2025-10-19,Sunday,Sunny,235,70,Cold Coffee,Regular Day,58,36,36,22
+2025-10-20,Monday,Cold,461,90,Veg Thali,Festival,162,171,162,0
+2025-10-20,Monday,Cold,461,75,Masala Dosa,Festival,109,115,109,0
+2025-10-20,Monday,Cold,461,38,Fried Rice,Festival,89,96,89,0
+2025-10-20,Monday,,461,39,Samosa,Festival,104,124,104,0
+2025-10-20,Monday,Cold,461,30,Veg Sandwich,Festival,54,64,54,0
+2025-10-20,Monday,Cold,461,36,Cold Coffee,Festival,37,33,33,4
+2025-10-21,Tuesday,Hot,157,162,Veg Thali,Holiday,111,66,66,45
+2025-10-21,Tuesday,Hot,157,109,Masala Dosa,Holiday,73,35,35,38
+2025-10-21,Tuesday,Hot,157,89,Fried Rice,Holiday,67,52,52,15
+2025-10-21,Tuesday,Hot,157,104,Samosa,Holiday,62,36,36,26
+2025-10-21,Tuesday,Hot,157,54,Veg Sandwich,Holiday,39,25,25,14
+2025-10-21,Tuesday,Hot,157,33,Cold Coffee,Holiday,35,26,26,9
+2025-10-22,Wednesday,Cloudy,512,66,Veg Thali,Festival,146,143,143,3
+2025-10-22,Wednesday,Cloudy,512,35,Masala Dosa,Festival,91,108,91,0
+2025-10-22,Wednesday,Cloudy,512,52,Fried Rice,Festival,83,90,83,0
+2025-10-22,Wednesday,Cloudy,512,36,Samosa,Festival,107,124,107,0
+2025-10-22,Wednesday,Cloudy,512,25,Veg Sandwich,Festival,54,59,54,0
+2025-10-22,Wednesday,Cloudy,512,26,Cold Coffee,Festival,49,65,49,0
+2025-10-23,Thursday,Sunny,878,143,Veg Thali,Regular Day,213,217,213,0
+2025-10-23,Thursday,Sunny,878,91,Masala Dosa,Regular Day,130,142,130,0
+2025-10-23,Thursday,Sunny,878,83,Fried Rice,Regular Day,124,147,124,0
+2025-10-23,Thursday,Sunny,878,107,Samosa,Regular Day,157,134,134,23
+2025-10-23,Thursday,Sunny,878,54,Veg Sandwich,Regular Day,101,101,101,0
+2025-10-23,Thursday,Sunny,878,49,Cold Coffee,Regular Day,105,110,105,0
+2025-10-24,Friday,Sunny,812,213,Veg Thali,Regular Day,254,210,210,44
+2025-10-24,Friday,Sunny,812,130,Masala Dosa,Regular Day,141,129,129,12
+2025-10-24,Friday,Sunny,812,124,Fried Rice,Regular Day,141,119,119,22
+2025-10-24,Friday,Sunny,812,134,Samosa,Regular Day,166,139,139,27
+2025-10-24,Friday,Sunny,812,101,Veg Sandwich,Regular Day,118,95,95,23
+2025-10-24,Friday,Sunny,812,105,Cold Coffee,Regular Day,141,108,108,33
+2025-10-25,Saturday,Sunny,508,210,Veg Thali,Regular Day,177,98,98,79
+2025-10-25,Saturday,Sunny,508,129,Masala Dosa,Regular Day,115,76,76,39
+2025-10-25,Saturday,Sunny,508,119,Fried Rice,Regular Day,94,79,79,15
+2025-10-25,Saturday,Sunny,508,139,Samosa,Regular Day,113,75,75,38
+2025-10-25,Saturday,Sunny,508,95,Veg Sandwich,Regular Day,88,57,57,31
+2025-10-25,Saturday,Sunny,508,108,Cold Coffee,Regular Day,102,68,68,34
+2025-10-26,Sunday,Sunny,418,98,Veg Thali,Regular Day,106,96,96,10
+2025-10-26,Sunday,Sunny,418,76,Masala Dosa,Regular Day,75,62,62,13
+2025-10-26,Sunday,Sunny,418,79,Fried Rice,Regular Day,69,72,69,0
+2025-10-26,Sunday,Sunny,418,75,Samosa,Regular Day,73,51,51,22
+2025-10-26,Sunday,Sunny,418,57,Veg Sandwich,Regular Day,52,42,42,10
+2025-10-26,Sunday,Sunny,418,68,Cold Coffee,Regular Day,67,57,57,10
+2025-10-27,Monday,Sunny,831,96,Veg Thali,Regular Day,185,203,185,0
+2025-10-27,Monday,Sunny,831,62,Masala Dosa,Regular Day,117,131,117,0
+2025-10-27,Monday,Sunny,831,69,Fried Rice,Regular Day,137,138,137,0
+2025-10-27,Monday,Sunny,831,51,Samosa,Regular Day,116,137,116,0
+2025-10-27,Monday,Sunny,831,42,Veg Sandwich,Regular Day,103,96,96,7
+2025-10-27,Monday,Sunny,831,57,Cold Coffee,Regular Day,109,108,108,1
+2025-10-28,Tuesday,Hot,825,185,Veg Thali,Regular Day,215,169,169,46
+2025-10-28,Tuesday,Hot,825,117,Masala Dosa,Regular Day,151,99,99,52
+2025-10-28,Tuesday,Hot,825,137,Fried Rice,Regular Day,129,118,118,11
+2025-10-28,Tuesday,Hot,825,116,Samosa,Regular Day,137,105,105,32
+2025-10-28,Tuesday,Hot,825,96,Veg Sandwich,Regular Day,133,126,126,7
+2025-10-28,Tuesday,Hot,825,108,Cold Coffee,Regular Day,159,148,148,11
+2025-10-29,Wednesday,Cloudy,858,169,Veg Thali,Regular Day,232,209,209,23
+2025-10-29,Wednesday,Cloudy,858,99,Masala Dosa,Regular Day,139,136,136,3
+2025-10-29,Wednesday,Cloudy,858,118,Fried Rice,Regular Day,158,125,125,33
+2025-10-29,Wednesday,Cloudy,858,105,Samosa,Regular Day,153,208,153,0
+2025-10-29,Wednesday,Cloudy,858,126,Veg Sandwich,Regular Day,119,114,114,5
+2025-10-29,Wednesday,Cloudy,858,148,Cold Coffee,Regular Day,143,101,101,42
+2025-10-30,Thursday,Sunny,932,209,Veg Thali,Regular Day,267,225,225,42
+2025-10-30,Thursday,Sunny,932,136,Masala Dosa,Regular Day,178,128,128,50
+2025-10-30,Thursday,Sunny,932,125,Fried Rice,Regular Day,143,143,143,0
+2025-10-30,Thursday,Sunny,932,153,Samosa,Regular Day,167,159,159,8
+2025-10-30,Thursday,Sunny,932,114,Veg Sandwich,Regular Day,128,111,111,17
+2025-10-30,Thursday,Sunny,932,101,Cold Coffee,Regular Day,129,124,124,5
+2025-10-31,Friday,Rainy,717,225,Veg Thali,Regular Day,247,207,207,40
+2025-10-31,Friday,Rainy,717,128,Masala Dosa,Regular Day,163,134,134,29
+2025-10-31,Friday,Rainy,717,143,Fried Rice,Regular Day,144,119,119,25
+2025-10-31,Friday,Rainy,717,159,Samosa,Regular Day,190,193,190,0
+2025-10-31,Friday,Rainy,717,111,Veg Sandwich,Regular Day,117,89,89,28
+2025-10-31,Friday,Rainy,717,124,Cold Coffee,Regular Day,84,52,52,32
+2025-11-01,Saturday,Cloudy,481,207,Veg Thali,Regular Day,182,107,107,75
+2025-11-01,Saturday,Cloudy,481,134,Masala Dosa,Regular Day,126,94,94,32
+2025-11-01,Saturday,Cloudy,481,119,Fried Rice,Regular Day,107,72,72,35
+2025-11-01,Saturday,Cloudy,481,190,Samosa,Regular Day,142,105,105,37
+2025-11-01,Saturday,Cloudy,481,89,Veg Sandwich,Regular Day,86,68,68,18
+2025-11-01,Saturday,Cloudy,481,52,Cold Coffee,Regular Day,60,45,45,15
+2025-11-02,Sunday,Sunny,251,107,Veg Thali,Regular Day,91,93,91,0
+2025-11-02,Sunday,Sunny,251,94,Masala Dosa,Regular Day,80,49,49,31
+2025-11-02,Sunday,Sunny,251,72,Fried Rice,Regular Day,60,50,50,10
+2025-11-02,Sunday,Sunny,251,105,Samosa,Regular Day,86,24,24,62
+2025-11-02,Sunday,Sunny,251,68,Veg Sandwich,Regular Day,53,35,35,18
+2025-11-02,Sunday,Sunny,251,45,Cold Coffee,Regular Day,48,35,35,13
+2025-11-03,Monday,Cloudy,864,91,Veg Thali,Regular Day,167,186,167,0
+2025-11-03,Monday,Cloudy,864,49,Masala Dosa,Regular Day,126,143,126,0
+2025-11-03,Monday,Cloudy,864,50,Fried Rice,Regular Day,126,130,126,0
+2025-11-03,Monday,Cloudy,864,24,Samosa,Regular Day,114,159,114,0
+2025-11-03,Monday,Cloudy,864,35,Veg Sandwich,Regular Day,87,81,81,6
+2025-11-03,Monday,Cloudy,864,35,Cold Coffee,Regular Day,89,82,82,7
+2025-11-04,Tuesday,Rainy,795,167,Veg Thali,Regular Day,212,213,212,0
+2025-11-04,Tuesday,Rainy,795,126,Masala Dosa,Regular Day,154,147,147,7
+2025-11-04,Tuesday,Rainy,795,126,Fried Rice,Regular Day,162,126,126,36
+2025-11-04,Tuesday,Rainy,795,114,Samosa,Regular Day,220,189,189,31
+2025-11-04,Tuesday,Rainy,795,81,Veg Sandwich,Regular Day,106,81,81,25
+2025-11-04,Tuesday,Rainy,795,82,Cold Coffee,Regular Day,67,63,63,4
+2025-11-05,Wednesday,Rainy,581,212,Veg Thali,Festival,248,177,177,71
+2025-11-05,Wednesday,Rainy,581,147,Masala Dosa,Festival,170,134,134,36
+2025-11-05,Wednesday,Rainy,581,126,Fried Rice,Festival,118,127,118,0
+2025-11-05,Wednesday,Rainy,581,189,Samosa,Festival,219,180,180,39
+2025-11-05,Wednesday,Rainy,581,81,Veg Sandwich,Festival,78,81,78,0
+2025-11-05,Wednesday,Rainy,581,63,Cold Coffee,Festival,61,56,56,5
+2025-11-06,Thursday,Cloudy,730,177,Veg Thali,Regular Day,230,193,193,37
+2025-11-06,Thursday,Cloudy,730,134,Masala Dosa,Regular Day,143,133,133,10
+2025-11-06,Thursday,Cloudy,730,118,Fried Rice,Regular Day,129,125,125,4
+2025-11-06,Thursday,Cloudy,730,180,Samosa,Regular Day,178,156,156,22
+2025-11-06,Thursday,Cloudy,730,78,Veg Sandwich,Regular Day,108,94,94,14
+2025-11-06,Thursday,Cloudy,730,56,Cold Coffee,Regular Day,88,84,84,4
+2025-11-07,Friday,Sunny,726,193,Veg Thali,Regular Day,227,200,200,27
+2025-11-07,Friday,Sunny,726,133,Masala Dosa,Regular Day,148,108,108,40
+2025-11-07,Friday,Sunny,726,125,Fried Rice,Regular Day,126,127,126,0
+2025-11-07,Friday,Sunny,726,156,Samosa,Regular Day,143,142,142,1
+2025-11-07,Friday,Sunny,726,94,Veg Sandwich,Regular Day,103,91,91,12
+2025-11-07,Friday,Sunny,726,84,Cold Coffee,Regular Day,106,115,106,0
+2025-11-08,Saturday,Hot,469,200,Veg Thali,Regular Day,135,97,97,38
+2025-11-08,Saturday,Hot,469,108,Masala Dosa,Regular Day,85,61,61,24
+2025-11-08,Saturday,Hot,469,126,Fried Rice,Regular Day,91,53,53,38
+2025-11-08,Saturday,Hot,469,142,Samosa,Regular Day,108,66,66,42
+2025-11-08,Saturday,Hot,469,91,Veg Sandwich,Regular Day,89,66,66,23
+2025-11-08,Saturday,Hot,469,106,Cold Coffee,Regular Day,95,81,81,14
+2025-11-09,Sunday,Rainy,199,97,Veg Thali,Regular Day,82,63,63,19
+2025-11-09,Sunday,Rainy,199,61,Masala Dosa,Regular Day,61,52,52,9
+2025-11-09,Sunday,Rainy,199,53,Fried Rice,Regular Day,56,47,47,9
+2025-11-09,Sunday,Rainy,199,66,Samosa,Regular Day,77,50,50,27
+2025-11-09,Sunday,Rainy,199,66,Veg Sandwich,Regular Day,53,22,22,31
+2025-11-09,Sunday,Rainy,199,81,Cold Coffee,Regular Day,48,27,27,21
+2025-11-10,Monday,Sunny,935,63,Veg Thali,Regular Day,159,179,159,0
+2025-11-10,Monday,Sunny,935,52,Masala Dosa,Regular Day,116,130,116,0
+2025-11-10,Monday,Sunny,935,47,Fried Rice,Regular Day,120,137,120,0
+2025-11-10,Monday,Sunny,935,50,Samosa,Regular Day,127,164,127,0
+2025-11-10,Monday,Sunny,935,22,Veg Sandwich,Regular Day,92,111,92,0
+2025-11-10,Monday,,935,27,Cold Coffee,Regular Day,107,134,107,0
+2025-11-11,Tuesday,Sunny,945,159,Veg Thali,Regular Day,200,221,200,0
+2025-11-11,Tuesday,Sunny,945,116,Masala Dosa,Regular Day,160,166,160,0
+2025-11-11,Tuesday,Sunny,945,120,Fried Rice,Regular Day,153,143,143,10
+2025-11-11,Tuesday,Sunny,945,127,Samosa,Regular Day,161,141,141,20
+2025-11-11,Tuesday,Sunny,945,92,Veg Sandwich,Regular Day,134,123,123,11
+2025-11-11,Tuesday,Sunny,945,,Cold Coffee,Regular Day,153,141,141,12
+2025-11-12,Wednesday,Sunny,942,200,Veg Thali,Regular Day,250,204,204,46
+2025-11-12,Wednesday,Sunny,942,160,Masala Dosa,Regular Day,164,171,164,0
+2025-11-12,Wednesday,Sunny,942,143,Fried Rice,Regular Day,186,147,147,39
+2025-11-12,Wednesday,Sunny,942,141,Samosa,Regular Day,190,164,164,26
+2025-11-12,Wednesday,Sunny,942,123,Veg Sandwich,Regular Day,126,120,120,6
+2025-11-12,Wednesday,Sunny,942,141,Cold Coffee,Regular Day,174,130,130,44
+2025-11-13,Thursday,Cold,960,204,Veg Thali,Regular Day,290,233,233,57
+2025-11-13,Thursday,Cold,960,164,Masala Dosa,Regular Day,193,169,169,24
+2025-11-13,Thursday,Cold,960,147,Fried Rice,Regular Day,176,177,176,0
+2025-11-13,Thursday,Cold,960,164,Samosa,Regular Day,232,193,193,39
+2025-11-13,Thursday,Cold,960,120,Veg Sandwich,Regular Day,131,96,96,35
+2025-11-13,Thursday,Cold,960,130,Cold Coffee,Regular Day,93,49,49,44
+2025-11-14,Friday,Sunny,730,233,Veg Thali,Regular Day,243,183,183,60
+2025-11-14,Friday,Sunny,730,169,Masala Dosa,Regular Day,147,132,132,15
+2025-11-14,Friday,Sunny,730,176,Fried Rice,Regular Day,155,123,123,32
+2025-11-14,Friday,Sunny,730,193,Samosa,Regular Day,177,128,128,49
+2025-11-14,Friday,Sunny,730,96,Veg Sandwich,Regular Day,120,86,86,34
+2025-11-14,Friday,Sunny,730,49,Cold Coffee,Regular Day,91,103,91,0
+2025-11-15,Saturday,Cold,490,183,Veg Thali,Regular Day,170,115,115,55
+2025-11-15,Saturday,Cold,490,132,Masala Dosa,Regular Day,118,86,86,32
+2025-11-15,Saturday,Cold,490,123,Fried Rice,Regular Day,97,82,82,15
+2025-11-15,Saturday,Cold,490,128,Samosa,Regular Day,115,72,72,43
+2025-11-15,Saturday,Cold,490,86,Veg Sandwich,Regular Day,74,50,50,24
+2025-11-15,Saturday,Cold,490,91,Cold Coffee,Regular Day,63,34,34,29
+2025-11-16,Sunday,Sunny,267,115,Veg Thali,Regular Day,93,59,59,34
+2025-11-16,Sunday,Sunny,267,86,Masala Dosa,Regular Day,68,61,61,7
+2025-11-16,Sunday,Sunny,267,82,Fried Rice,Regular Day,70,69,69,1
+2025-11-16,Sunday,Sunny,267,72,Samosa,Regular Day,70,45,45,25
+2025-11-16,Sunday,Sunny,267,50,Veg Sandwich,Regular Day,47,52,47,0
+2025-11-16,Sunday,Sunny,267,34,Cold Coffee,Regular Day,44,32,32,12
+2025-11-17,Monday,Sunny,865,59,Veg Thali,Regular Day,157,210,157,0
+2025-11-17,Monday,Sunny,865,61,Masala Dosa,Regular Day,123,154,123,0
+2025-11-17,Monday,Sunny,865,69,Fried Rice,Regular Day,136,151,136,0
+2025-11-17,Monday,Sunny,865,45,Samosa,Regular Day,132,153,132,0
+2025-11-17,Monday,Sunny,865,47,Veg Sandwich,Regular Day,99,100,99,0
+2025-11-17,Monday,Sunny,865,32,Cold Coffee,Regular Day,116,116,116,0
+2025-11-18,Tuesday,Cold,837,157,Veg Thali,Regular Day,214,198,198,16
+2025-11-18,Tuesday,Cold,837,123,Masala Dosa,Regular Day,164,156,156,8
+2025-11-18,Tuesday,Cold,837,136,Fried Rice,Regular Day,178,153,153,25
+2025-11-18,Tuesday,Cold,837,132,Samosa,Regular Day,186,170,170,16
+2025-11-18,Tuesday,Cold,837,99,Veg Sandwich,Regular Day,116,95,95,21
+2025-11-18,Tuesday,Cold,837,116,Cold Coffee,Regular Day,88,62,62,26
+2025-11-19,Wednesday,Cold,749,198,Veg Thali,Regular Day,223,209,209,14
+2025-11-19,Wednesday,Cold,749,156,Masala Dosa,Regular Day,168,157,157,11
+2025-11-19,Wednesday,Cold,749,153,Fried Rice,Regular Day,187,133,133,54
+2025-11-19,Wednesday,Cold,749,170,Samosa,Regular Day,188,169,169,19
+2025-11-19,Wednesday,Cold,749,95,Veg Sandwich,Regular Day,99,87,87,12
+2025-11-19,Wednesday,Cold,749,62,Cold Coffee,Regular Day,61,39,39,22
+2025-11-20,Thursday,Cloudy,927,209,Veg Thali,Regular Day,263,216,216,47
+2025-11-20,Thursday,Cloudy,927,157,Masala Dosa,Regular Day,182,160,160,22
+2025-11-20,Thursday,Cloudy,927,133,Fried Rice,Regular Day,176,130,130,46
+2025-11-20,Thursday,Cloudy,927,169,Samosa,Regular Day,179,169,169,10
+2025-11-20,Thursday,Cloudy,927,87,Veg Sandwich,Regular Day,129,124,124,5
+2025-11-20,Thursday,Cloudy,927,39,Cold Coffee,Regular Day,93,95,93,0
+2025-11-21,Friday,Sunny,811,216,Veg Thali,Regular Day,213,196,196,17
+2025-11-21,Friday,Sunny,811,160,Masala Dosa,Regular Day,184,153,153,31
+2025-11-21,Friday,Sunny,811,130,Fried Rice,Regular Day,140,105,105,35
+2025-11-21,Friday,Sunny,811,169,Samosa,Regular Day,170,132,132,38
+2025-11-21,Friday,Sunny,811,124,Veg Sandwich,Regular Day,130,100,100,30
+2025-11-21,Friday,Sunny,811,93,Cold Coffee,Regular Day,123,122,122,1
+2025-11-22,Saturday,Sunny,503,196,Veg Thali,Regular Day,173,109,109,64
+2025-11-22,Saturday,Sunny,503,153,Masala Dosa,Regular Day,123,95,95,28
+2025-11-22,Saturday,Sunny,503,105,Fried Rice,Regular Day,96,65,65,31
+2025-11-22,Saturday,,503,132,Samosa,Regular Day,103,80,80,23
+2025-11-22,Saturday,Sunny,503,100,Veg Sandwich,Regular Day,94,63,63,31
+2025-11-22,Saturday,Sunny,503,122,Cold Coffee,Regular Day,96,66,66,30
+2025-11-23,Sunday,Sunny,245,109,Veg Thali,Regular Day,96,52,52,44
+2025-11-23,Sunday,Sunny,245,95,Masala Dosa,Regular Day,83,71,71,12
+2025-11-23,Sunday,Sunny,245,65,Fried Rice,Regular Day,65,43,43,22
+2025-11-23,Sunday,Sunny,245,80,Samosa,Regular Day,77,42,42,35
+2025-11-23,Sunday,Sunny,245,63,Veg Sandwich,Regular Day,50,33,33,17
+2025-11-23,Sunday,Sunny,245,66,Cold Coffee,Regular Day,66,38,38,28
+2025-11-24,Monday,Sunny,925,52,Veg Thali,Exam Week,206,209,206,0
+2025-11-24,Monday,Sunny,925,71,Masala Dosa,Exam Week,134,147,134,0
+2025-11-24,Monday,Sunny,925,43,Fried Rice,Exam Week,111,140,111,0
+2025-11-24,Monday,Sunny,925,42,Samosa,Exam Week,153,201,153,0
+2025-11-24,Monday,Sunny,925,33,Veg Sandwich,Exam Week,122,116,116,6
+2025-11-24,Monday,Sunny,925,38,Cold Coffee,Exam Week,125,141,125,0
+2025-11-25,Tuesday,Cloudy,1010,206,Veg Thali,Exam Week,264,276,264,0
+2025-11-25,Tuesday,Cloudy,1010,134,Masala Dosa,Exam Week,197,185,185,12
+2025-11-25,Tuesday,Cloudy,1010,111,Fried Rice,Exam Week,167,156,156,11
+2025-11-25,Tuesday,Cloudy,1010,153,Samosa,Exam Week,233,219,219,14
+2025-11-25,Tuesday,Cloudy,1010,116,Veg Sandwich,Exam Week,136,153,136,0
+2025-11-25,Tuesday,Cloudy,1010,125,Cold Coffee,Exam Week,148,131,131,17
+2025-11-26,Wednesday,Sunny,953,264,Veg Thali,Exam Week,317,257,257,60
+2025-11-26,Wednesday,Sunny,953,185,Masala Dosa,Exam Week,230,171,171,59
+2025-11-26,Wednesday,Sunny,953,156,Fried Rice,Exam Week,166,144,144,22
+2025-11-26,Wednesday,Sunny,953,219,Samosa,Exam Week,218,213,213,5
+2025-11-26,Wednesday,Sunny,953,136,Veg Sandwich,Exam Week,170,152,152,18
+2025-11-26,Wednesday,Sunny,953,131,Cold Coffee,Exam Week,177,178,177,0
+2025-11-27,Thursday,Sunny,889,257,Veg Thali,Exam Week,313,225,225,88
+2025-11-27,Thursday,Sunny,889,171,Masala Dosa,Exam Week,181,176,176,5
+2025-11-27,Thursday,Sunny,,144,Fried Rice,Exam Week,177,141,141,36
+2025-11-27,Thursday,Sunny,889,213,Samosa,Exam Week,244,165,165,79
+2025-11-27,Thursday,Sunny,889,152,Veg Sandwich,Exam Week,165,142,142,23
+2025-11-27,Thursday,Sunny,889,177,Cold Coffee,Exam Week,199,164,164,35
+2025-11-28,Friday,Sunny,983,225,Veg Thali,Exam Week,264,238,238,26
+2025-11-28,Friday,Sunny,983,176,Masala Dosa,Exam Week,200,151,151,49
+2025-11-28,Friday,Sunny,983,141,Fried Rice,Exam Week,184,157,157,27
+2025-11-28,Friday,Sunny,983,165,Samosa,Exam Week,178,202,178,0
+2025-11-28,Friday,Sunny,983,142,Veg Sandwich,Exam Week,153,147,147,6
+2025-11-28,Friday,Sunny,983,164,Cold Coffee,Exam Week,190,184,184,6
+2025-11-29,Saturday,Sunny,460,238,Veg Thali,Exam Week,202,152,152,50
+2025-11-29,Saturday,Sunny,460,151,Masala Dosa,Exam Week,129,102,102,27
+2025-11-29,Saturday,Sunny,460,157,Fried Rice,Exam Week,118,104,104,14
+2025-11-29,Saturday,Sunny,460,178,Samosa,Exam Week,156,104,104,52
+2025-11-29,Saturday,Sunny,460,147,Veg Sandwich,Exam Week,122,61,61,61
+2025-11-29,Saturday,Sunny,460,184,Cold Coffee,Exam Week,140,85,85,55
+2025-11-30,Sunday,Sunny,585,152,Veg Thali,Exam Week,153,119,119,34
+2025-11-30,Sunday,Sunny,585,102,Masala Dosa,Exam Week,99,65,65,34
+2025-11-30,Sunday,Sunny,585,104,Fried Rice,Exam Week,103,88,88,15
+2025-11-30,Sunday,Sunny,585,104,Samosa,Exam Week,110,116,110,0
+2025-11-30,Sunday,Sunny,585,61,Veg Sandwich,Exam Week,72,83,72,0
+2025-11-30,Sunday,Sunny,585,85,Cold Coffee,Exam Week,94,86,86,8
+2025-12-01,Monday,Cloudy,936,119,Veg Thali,Exam Week,250,228,228,22
+2025-12-01,Monday,Cloudy,936,65,Masala Dosa,Exam Week,150,188,150,0
+2025-12-01,Monday,Cloudy,936,88,Fried Rice,Exam Week,145,157,145,0
+2025-12-01,Monday,Cloudy,936,110,Samosa,Exam Week,234,223,223,11
+2025-12-01,Monday,Cloudy,936,72,Veg Sandwich,Exam Week,144,124,124,20
+2025-12-01,Monday,Cloudy,936,86,Cold Coffee,Exam Week,123,123,123,0
+2025-12-02,Tuesday,Sunny,924,228,Veg Thali,Exam Week,278,239,239,39
+2025-12-02,Tuesday,Sunny,924,150,Masala Dosa,Exam Week,168,176,168,0
+2025-12-02,Tuesday,Sunny,924,145,Fried Rice,Exam Week,160,138,138,22
+2025-12-02,Tuesday,Sunny,924,223,Samosa,Exam Week,247,194,194,53
+2025-12-02,Tuesday,Sunny,924,124,Veg Sandwich,Exam Week,151,130,130,21
+2025-12-02,Tuesday,Sunny,924,123,Cold Coffee,Exam Week,165,168,165,0
+2025-12-03,Wednesday,Cold,944,239,Veg Thali,Exam Week,274,273,273,1
+2025-12-03,Wednesday,Cold,944,168,Masala Dosa,Exam Week,213,205,205,8
+2025-12-03,Wednesday,Cold,944,138,Fried Rice,Exam Week,169,170,169,0
+2025-12-03,Wednesday,Cold,944,194,Samosa,Exam Week,265,266,265,0
+2025-12-03,Wednesday,Cold,944,130,Veg Sandwich,Exam Week,142,136,136,6
+2025-12-03,Wednesday,Cold,944,165,Cold Coffee,Exam Week,119,84,84,35
+2025-12-04,Thursday,Cold,918,273,Veg Thali,Exam Week,336,272,272,64
+2025-12-04,Thursday,Cold,918,205,Masala Dosa,Exam Week,232,223,223,9
+2025-12-04,Thursday,Cold,918,169,Fried Rice,Exam Week,185,160,160,25
+2025-12-04,Thursday,Cold,918,265,Samosa,Exam Week,287,264,264,23
+2025-12-04,Thursday,Cold,918,136,Veg Sandwich,Exam Week,147,125,125,22
+2025-12-04,Thursday,Cold,918,84,Cold Coffee,Exam Week,78,73,73,5
+2025-12-05,Friday,Cold,969,272,Veg Thali,Exam Week,282,272,272,10
+2025-12-05,Friday,Cold,969,223,Masala Dosa,Exam Week,241,199,199,42
+2025-12-05,Friday,Cold,969,160,Fried Rice,Exam Week,175,166,166,9
+2025-12-05,Friday,Cold,969,264,Samosa,Exam Week,282,258,258,24
+2025-12-05,Friday,Cold,969,125,Veg Sandwich,Exam Week,144,125,125,19
+2025-12-05,Friday,Cold,969,73,Cold Coffee,Exam Week,79,56,56,23
+2025-12-06,Saturday,Cold,499,272,Veg Thali,Exam Week,229,163,163,66
+2025-12-06,Saturday,Cold,499,199,Masala Dosa,Exam Week,154,116,116,38
+2025-12-06,Saturday,Cold,499,166,Fried Rice,Exam Week,153,93,93,60
+2025-12-06,Saturday,Cold,499,258,Samosa,Exam Week,227,145,145,82
+2025-12-06,Saturday,Cold,499,125,Veg Sandwich,Exam Week,111,71,71,40
+2025-12-06,Saturday,Cold,499,56,Cold Coffee,Exam Week,46,28,28,18
+2025-12-07,Sunday,Sunny,344,163,Veg Thali,Regular Day,138,86,86,52
+2025-12-07,Sunday,Sunny,344,116,Masala Dosa,Regular Day,93,76,76,17
+2025-12-07,Sunday,Sunny,344,93,Fried Rice,Regular Day,80,64,64,16
+2025-12-07,Sunday,Sunny,344,145,Samosa,Regular Day,106,78,78,28
+2025-12-07,Sunday,Sunny,344,71,Veg Sandwich,Regular Day,69,39,39,30
+2025-12-07,Sunday,Sunny,344,28,Cold Coffee,Regular Day,46,36,36,10
+2025-12-08,Monday,Sunny,872,86,Veg Thali,Regular Day,192,206,192,0
+2025-12-08,Monday,Sunny,872,76,Masala Dosa,Regular Day,134,152,134,0
+2025-12-08,Monday,Sunny,872,64,Fried Rice,Regular Day,122,112,112,10
+2025-12-08,Monday,Sunny,872,78,Samosa,Regular Day,142,138,138,4
+2025-12-08,Monday,Sunny,872,39,Veg Sandwich,Regular Day,101,101,101,0
+2025-12-08,Monday,Sunny,872,36,Cold Coffee,Regular Day,120,125,120,0
+2025-12-09,Tuesday,Cold,868,192,Veg Thali,Regular Day,270,215,215,55
+2025-12-09,Tuesday,Cold,868,134,Masala Dosa,Regular Day,185,174,174,11
+2025-12-09,Tuesday,Cold,868,112,Fried Rice,Regular Day,153,133,133,20
+2025-12-09,Tuesday,Cold,868,138,Samosa,Regular Day,222,195,195,27
+2025-12-09,Tuesday,Cold,868,101,Veg Sandwich,Regular Day,101,83,83,18
+2025-12-09,Tuesday,Cold,868,120,Cold Coffee,Regular Day,96,53,53,43
+2025-12-10,Wednesday,Sunny,833,215,Veg Thali,Regular Day,215,229,215,0
+2025-12-10,Wednesday,Sunny,833,174,Masala Dosa,Regular Day,179,169,169,10
+2025-12-10,Wednesday,Sunny,833,133,Fried Rice,Regular Day,164,132,132,32
+2025-12-10,Wednesday,Sunny,833,195,Samosa,Regular Day,168,171,168,0
+2025-12-10,Wednesday,Sunny,833,83,Veg Sandwich,Regular Day,109,106,106,3
+2025-12-10,Wednesday,Sunny,833,53,Cold Coffee,Regular Day,114,110,110,4
+2025-12-11,Thursday,Sunny,889,215,Veg Thali,Regular Day,260,202,202,58
+2025-12-11,Thursday,Sunny,889,169,Masala Dosa,Regular Day,186,157,157,29
+2025-12-11,Thursday,Sunny,889,132,Fried Rice,Regular Day,137,126,126,11
+2025-12-11,Thursday,Sunny,889,168,Samosa,Regular Day,161,154,154,7
+2025-12-11,Thursday,Sunny,889,106,Veg Sandwich,Regular Day,116,94,94,22
+2025-12-11,Thursday,Sunny,889,110,Cold Coffee,Regular Day,157,144,144,13
+2025-12-12,Friday,Cold,789,202,Veg Thali,Regular Day,215,220,215,0
+2025-12-12,Friday,Cold,789,157,Masala Dosa,Regular Day,173,139,139,34
+2025-12-12,Friday,Cold,789,126,Fried Rice,Regular Day,160,137,137,23
+2025-12-12,Friday,Cold,789,154,Samosa,Regular Day,209,178,178,31
+2025-12-12,Friday,Cold,789,94,Veg Sandwich,Regular Day,92,90,90,2
+2025-12-12,Friday,Cold,789,144,Cold Coffee,Regular Day,102,63,63,39
+2025-12-13,Saturday,Cold,354,215,Veg Thali,Regular Day,152,119,119,33
+2025-12-13,Saturday,Cold,354,139,Masala Dosa,Regular Day,107,82,82,25
+2025-12-13,Saturday,Cold,354,137,Fried Rice,Regular Day,103,50,50,53
+2025-12-13,Saturday,Cold,354,178,Samosa,Regular Day,138,84,84,54
+2025-12-13,Saturday,Cold,354,90,Veg Sandwich,Regular Day,69,49,49,20
+2025-12-13,Saturday,Cold,354,63,Cold Coffee,Regular Day,39,38,38,1
+2025-12-14,Sunday,Sunny,292,119,Veg Thali,Regular Day,100,93,93,7
+2025-12-14,Sunday,Sunny,292,82,Masala Dosa,Regular Day,80,56,56,24
+2025-12-14,Sunday,Sunny,292,50,Fried Rice,Regular Day,59,39,39,20
+2025-12-14,Sunday,Sunny,,84,Samosa,Regular Day,80,61,61,19
+2025-12-14,Sunday,Sunny,292,49,Veg Sandwich,Regular Day,45,40,40,5
+2025-12-14,Sunday,Sunny,292,38,Cold Coffee,Regular Day,47,41,41,6
+2025-12-15,Monday,Cloudy,1004,93,Veg Thali,Regular Day,207,205,205,2
+2025-12-15,Monday,Cloudy,1004,56,Masala Dosa,Regular Day,146,158,146,0
+2025-12-15,Monday,Cloudy,1004,39,Fried Rice,Regular Day,133,134,133,0
+2025-12-15,Monday,Cloudy,1004,61,Samosa,Regular Day,165,180,165,0
+2025-12-15,Monday,Cloudy,1004,40,Veg Sandwich,Regular Day,94,114,94,0
+2025-12-15,Monday,Cloudy,1004,41,Cold Coffee,Regular Day,92,84,84,8
+2025-12-16,Tuesday,Cold,918,205,Veg Thali,Regular Day,244,243,243,1
+2025-12-16,Tuesday,Cold,918,146,Masala Dosa,Regular Day,188,180,180,8
+2025-12-16,Tuesday,Cold,918,133,Fried Rice,Regular Day,169,172,169,0
+2025-12-16,Tuesday,Cold,918,165,Samosa,Regular Day,203,221,203,0
+2025-12-16,Tuesday,Cold,918,94,Veg Sandwich,Regular Day,115,102,102,13
+2025-12-16,Tuesday,Cold,918,84,Cold Coffee,Regular Day,82,47,47,35
+2025-12-17,Wednesday,Sunny,801,243,Veg Thali,Regular Day,242,205,205,37
+2025-12-17,Wednesday,Sunny,801,180,Masala Dosa,Regular Day,182,151,151,31
+2025-12-17,Wednesday,Sunny,801,169,Fried Rice,Regular Day,150,145,145,5
+2025-12-17,Wednesday,Sunny,801,203,Samosa,Regular Day,176,159,159,17
+2025-12-17,Wednesday,Sunny,801,102,Veg Sandwich,Regular Day,124,116,116,8
+2025-12-17,Wednesday,Sunny,801,47,Cold Coffee,Regular Day,107,95,95,12
+2025-12-18,Thursday,Sunny,779,205,Veg Thali,Regular Day,228,213,213,15
+2025-12-18,Thursday,Sunny,779,151,Masala Dosa,Regular Day,176,143,143,33
+2025-12-18,Thursday,Sunny,779,145,Fried Rice,Regular Day,147,129,129,18
+2025-12-18,Thursday,Sunny,779,159,Samosa,Regular Day,153,140,140,13
+2025-12-18,Thursday,Sunny,779,116,Veg Sandwich,Regular Day,126,116,116,10
+2025-12-18,Thursday,Sunny,779,95,Cold Coffee,Regular Day,129,119,119,10
+2025-12-19,Friday,Cold,692,213,Veg Thali,Regular Day,246,213,213,33
+2025-12-19,Friday,Cold,692,143,Masala Dosa,Regular Day,156,152,152,4
+2025-12-19,Friday,Cold,692,129,Fried Rice,Regular Day,156,129,129,27
+2025-12-19,Friday,Cold,692,140,Samosa,Regular Day,180,165,165,15
+2025-12-19,Friday,Cold,692,116,Veg Sandwich,Regular Day,118,85,85,33
+2025-12-19,Friday,Cold,,119,Cold Coffee,Regular Day,89,48,48,41
+2025-12-20,Saturday,Cold,501,213,Veg Thali,Regular Day,167,121,121,46
+2025-12-20,Saturday,Cold,501,152,Masala Dosa,Regular Day,147,100,100,47
+2025-12-20,Saturday,Cold,501,129,Fried Rice,Regular Day,121,72,72,49
+2025-12-20,Saturday,Cold,501,165,Samosa,Regular Day,146,109,109,37
+2025-12-20,Saturday,Cold,501,85,Veg Sandwich,Regular Day,69,64,64,5
+2025-12-20,Saturday,Cold,501,48,Cold Coffee,Regular Day,36,23,23,13
+2025-12-21,Sunday,Cold,201,121,Veg Thali,Regular Day,92,77,77,15
+2025-12-21,Sunday,Cold,201,100,Masala Dosa,Regular Day,82,68,68,14
+2025-12-21,Sunday,Cold,201,72,Fried Rice,Regular Day,64,48,48,16
+2025-12-21,Sunday,Cold,201,109,Samosa,Regular Day,98,86,86,12
+2025-12-21,Sunday,,,64,Veg Sandwich,Regular Day,55,31,31,24
+2025-12-21,Sunday,Cold,201,23,Cold Coffee,Regular Day,23,23,23,0
+2025-12-22,Monday,Sunny,1089,77,Veg Thali,Regular Day,214,250,214,0
+2025-12-22,Monday,Sunny,1089,68,Masala Dosa,Regular Day,162,194,162,0
+2025-12-22,Monday,Sunny,1089,48,Fried Rice,Regular Day,117,130,117,0
+2025-12-22,Monday,Sunny,1089,86,Samosa,Regular Day,164,174,164,0
+2025-12-22,Monday,Sunny,1089,31,Veg Sandwich,Regular Day,112,115,112,0
+2025-12-22,Monday,Sunny,1089,23,Cold Coffee,Regular Day,115,143,115,0
+2025-12-23,Tuesday,Sunny,790,214,Veg Thali,Regular Day,232,202,202,30
+2025-12-23,Tuesday,Sunny,790,,Masala Dosa,Regular Day,178,156,156,22
+2025-12-23,Tuesday,Sunny,790,117,Fried Rice,Regular Day,142,129,129,13
+2025-12-23,Tuesday,Sunny,790,164,Samosa,Regular Day,162,142,142,20
+2025-12-23,Tuesday,Sunny,790,112,Veg Sandwich,Regular Day,141,114,114,27
+2025-12-23,Tuesday,Sunny,790,115,Cold Coffee,Regular Day,133,121,121,12
+2025-12-24,Wednesday,Cold,912,202,Veg Thali,Regular Day,272,218,218,54
+2025-12-24,Wednesday,Cold,912,156,Masala Dosa,Regular Day,187,161,161,26
+2025-12-24,Wednesday,Cold,912,129,Fried Rice,Regular Day,153,163,153,0
+2025-12-24,Wednesday,Cold,912,142,Samosa,Regular Day,207,202,202,5
+2025-12-24,Wednesday,Cold,912,114,Veg Sandwich,Regular Day,114,99,99,15
+2025-12-24,Wednesday,Cold,912,121,Cold Coffee,Regular Day,88,56,56,32
+2025-12-25,Thursday,Sunny,304,218,Veg Thali,Holiday,139,68,68,71
+2025-12-25,Thursday,Sunny,304,161,Masala Dosa,Holiday,111,52,52,59
+2025-12-25,Thursday,Sunny,304,153,Fried Rice,Holiday,107,54,54,53
+2025-12-25,Thursday,Sunny,304,202,Samosa,Holiday,124,64,64,60
+2025-12-25,Thursday,Sunny,304,99,Veg Sandwich,Holiday,69,47,47,22
+2025-12-25,Thursday,Sunny,304,56,Cold Coffee,Holiday,44,46,44,0
+2025-12-26,Friday,Cloudy,854,68,Veg Thali,Regular Day,147,203,147,0
+2025-12-26,Friday,Cloudy,854,52,Masala Dosa,Regular Day,132,129,129,3
+2025-12-26,Friday,Cloudy,854,54,Fried Rice,Regular Day,105,114,105,0
+2025-12-26,Friday,Cloudy,854,64,Samosa,Regular Day,134,149,134,0
+2025-12-26,Friday,Cloudy,854,47,Veg Sandwich,Regular Day,97,86,86,11
+2025-12-26,Friday,Cloudy,854,44,Cold Coffee,Regular Day,75,87,75,0
+2025-12-27,Saturday,Sunny,486,147,Veg Thali,Regular Day,141,104,104,37
+2025-12-27,Saturday,Sunny,486,129,Masala Dosa,Regular Day,99,98,98,1
+2025-12-27,Saturday,Sunny,486,105,Fried Rice,Regular Day,88,63,63,25
+2025-12-27,Saturday,Sunny,486,134,Samosa,Regular Day,114,79,79,35
+2025-12-27,Saturday,Sunny,486,86,Veg Sandwich,Regular Day,84,68,68,16
+2025-12-27,Saturday,Sunny,486,75,Cold Coffee,Regular Day,90,68,68,22
+2025-12-28,Sunday,Cold,283,104,Veg Thali,Regular Day,96,83,83,13
+2025-12-28,Sunday,Cold,283,98,Masala Dosa,Regular Day,84,65,65,19
+2025-12-28,Sunday,Cold,283,63,Fried Rice,Regular Day,72,49,49,23
+2025-12-28,Sunday,Cold,283,79,Samosa,Regular Day,88,86,86,2
+2025-12-28,Sunday,Cold,283,68,Veg Sandwich,Regular Day,50,46,46,4
+2025-12-28,Sunday,Cold,283,68,Cold Coffee,Regular Day,45,29,29,16
+2025-12-29,Monday,Cold,928,83,Veg Thali,Regular Day,212,219,212,0
+2025-12-29,Monday,Cold,928,65,Masala Dosa,Regular Day,155,158,155,0
+2025-12-29,Monday,Cold,928,49,Fried Rice,Regular Day,139,157,139,0
+2025-12-29,Monday,Cold,928,86,Samosa,Regular Day,202,220,202,0
+2025-12-29,Monday,Cold,928,46,Veg Sandwich,Regular Day,94,96,94,0
+2025-12-29,Monday,Cold,928,29,Cold Coffee,Regular Day,47,49,47,0
+2025-12-30,Tuesday,Cold,954,212,Veg Thali,Regular Day,241,241,241,0
+2025-12-30,Tuesday,Cold,954,155,Masala Dosa,Regular Day,197,177,177,20
+2025-12-30,Tuesday,Cold,954,139,Fried Rice,Regular Day,182,166,166,16
+2025-12-30,Tuesday,Cold,954,202,Samosa,Regular Day,253,203,203,50
+2025-12-30,Tuesday,Cold,,94,Veg Sandwich,Regular Day,123,90,90,33
+2025-12-30,Tuesday,Cold,954,47,Cold Coffee,Regular Day,55,44,44,11
+2025-12-31,Wednesday,Sunny,845,241,Veg Thali,Regular Day,228,218,218,10
+2025-12-31,Wednesday,Sunny,845,177,Masala Dosa,Regular Day,204,145,145,59
+2025-12-31,Wednesday,Sunny,845,166,Fried Rice,Regular Day,155,151,151,4
+2025-12-31,Wednesday,Sunny,845,203,Samosa,Regular Day,196,154,154,42
+2025-12-31,Wednesday,Sunny,845,90,Veg Sandwich,Regular Day,134,101,101,33
+2025-12-31,Wednesday,Sunny,845,44,Cold Coffee,Regular Day,121,115,115,6
+2026-01-01,Thursday,Cloudy,280,218,Veg Thali,Holiday,146,93,93,53
+2026-01-01,Thursday,Cloudy,280,145,Masala Dosa,Holiday,105,47,47,58
+2026-01-01,Thursday,Cloudy,280,151,Fried Rice,Holiday,111,59,59,52
+2026-01-01,Thursday,Cloudy,280,154,Samosa,Holiday,95,62,62,33
+2026-01-01,Thursday,Cloudy,280,101,Veg Sandwich,Holiday,65,36,36,29
+2026-01-01,Thursday,Cloudy,280,115,Cold Coffee,Holiday,78,38,38,40
+2026-01-02,Friday,Sunny,827,93,Veg Thali,Regular Day,166,168,166,0
+2026-01-02,Friday,Sunny,827,47,Masala Dosa,Regular Day,116,114,114,2
+2026-01-02,Friday,Sunny,827,59,Fried Rice,Regular Day,112,124,112,0
+2026-01-02,Friday,Sunny,827,62,Samosa,Regular Day,110,135,110,0
+2026-01-02,Friday,Sunny,827,36,Veg Sandwich,Regular Day,79,89,79,0
+2026-01-02,Friday,Sunny,827,38,Cold Coffee,Regular Day,104,121,104,0
+2026-01-03,Saturday,Sunny,359,166,Veg Thali,Regular Day,147,108,108,39
+2026-01-03,Saturday,Sunny,359,114,Masala Dosa,Regular Day,104,70,70,34
+2026-01-03,Saturday,Sunny,359,112,Fried Rice,Regular Day,98,59,59,39
+2026-01-03,Saturday,Sunny,359,110,Samosa,Regular Day,83,70,70,13
+2026-01-03,Saturday,Sunny,359,79,Veg Sandwich,Regular Day,69,47,47,22
+2026-01-03,Saturday,Sunny,359,104,Cold Coffee,Regular Day,85,51,51,34
+2026-01-04,Sunday,Sunny,290,108,Veg Thali,Regular Day,102,74,74,28
+2026-01-04,Sunday,Sunny,290,70,Masala Dosa,Regular Day,73,50,50,23
+2026-01-04,Sunday,Sunny,290,59,Fried Rice,Regular Day,60,60,60,0
+2026-01-04,Sunday,Sunny,290,70,Samosa,Regular Day,70,82,70,0
+2026-01-04,Sunday,Sunny,290,47,Veg Sandwich,Regular Day,44,37,37,7
+2026-01-04,Sunday,Sunny,290,51,Cold Coffee,Regular Day,60,42,42,18
+2026-01-05,Monday,Cold,1027,74,Veg Thali,Regular Day,184,226,184,0
+2026-01-05,Monday,Cold,1027,50,Masala Dosa,Regular Day,135,179,135,0
+2026-01-05,Monday,Cold,1027,60,Fried Rice,Regular Day,154,155,154,0
+2026-01-05,Monday,Cold,1027,70,Samosa,Regular Day,185,214,185,0
+2026-01-05,Monday,Cold,1027,37,Veg Sandwich,Regular Day,86,96,86,0
+2026-01-05,Monday,Cold,1027,42,Cold Coffee,Regular Day,53,38,38,15
+2026-01-06,Tuesday,Cold,895,184,Veg Thali,Regular Day,257,246,246,11
+2026-01-06,Tuesday,Cold,895,135,Masala Dosa,Regular Day,168,178,168,0
+2026-01-06,Tuesday,Cold,895,154,Fried Rice,Regular Day,197,156,156,41
+2026-01-06,Tuesday,Cold,895,185,Samosa,Regular Day,213,212,212,1
+2026-01-06,Tuesday,Cold,895,86,Veg Sandwich,Regular Day,97,86,86,11
+2026-01-06,Tuesday,Cold,895,38,Cold Coffee,Regular Day,54,47,47,7
+2026-01-07,Wednesday,Cloudy,748,246,Veg Thali,Regular Day,267,199,199,68
+2026-01-07,Wednesday,Cloudy,748,168,Masala Dosa,Regular Day,175,141,141,34
+2026-01-07,Wednesday,Cloudy,748,156,Fried Rice,Regular Day,173,138,138,35
+2026-01-07,Wednesday,Cloudy,,212,Samosa,Regular Day,206,176,176,30
+2026-01-07,Wednesday,Cloudy,748,86,Veg Sandwich,Regular Day,109,100,100,9
+2026-01-07,Wednesday,Cloudy,748,47,Cold Coffee,Regular Day,86,88,86,0
+2026-01-08,Thursday,Rainy,813,199,Veg Thali,Regular Day,226,231,226,0
+2026-01-08,Thursday,Rainy,813,141,Masala Dosa,Regular Day,194,170,170,24
+2026-01-08,Thursday,Rainy,813,138,Fried Rice,Regular Day,145,140,140,5
+2026-01-08,Thursday,Rainy,813,176,Samosa,Regular Day,213,236,213,0
+2026-01-08,Thursday,Rainy,813,100,Veg Sandwich,Regular Day,110,81,81,29
+2026-01-08,Thursday,Rainy,813,86,Cold Coffee,Regular Day,74,51,51,23
+2026-01-09,Friday,Sunny,691,226,Veg Thali,Regular Day,207,182,182,25
+2026-01-09,Friday,Sunny,691,170,Masala Dosa,Regular Day,154,144,144,10
+2026-01-09,Friday,Sunny,691,140,Fried Rice,Regular Day,125,104,104,21
+2026-01-09,Friday,Sunny,691,213,Samosa,Regular Day,176,127,127,49
+2026-01-09,Friday,Sunny,691,81,Veg Sandwich,Regular Day,110,93,93,17
+2026-01-09,Friday,Sunny,691,51,Cold Coffee,Regular Day,83,118,83,0
+2026-01-10,Saturday,Sunny,319,182,Veg Thali,Regular Day,128,107,107,21
+2026-01-10,Saturday,Sunny,319,144,Masala Dosa,Regular Day,113,59,59,54
+2026-01-10,Saturday,Sunny,319,104,Fried Rice,Regular Day,77,60,60,17
+2026-01-10,Saturday,Sunny,319,127,Samosa,Regular Day,111,84,84,27
+2026-01-10,Saturday,Sunny,319,93,Veg Sandwich,Regular Day,83,49,49,34
+2026-01-10,Saturday,Sunny,319,83,Cold Coffee,Regular Day,84,54,54,30
+2026-01-11,Sunday,Sunny,255,107,Veg Thali,Regular Day,106,58,58,48
+2026-01-11,Sunday,Sunny,255,59,Masala Dosa,Regular Day,57,57,57,0
+2026-01-11,Sunday,Sunny,255,60,Fried Rice,Regular Day,63,48,48,15
+2026-01-11,Sunday,Sunny,255,84,Samosa,Regular Day,70,69,69,1
+2026-01-11,Sunday,Sunny,255,49,Veg Sandwich,Regular Day,53,42,42,11
+2026-01-11,Sunday,Sunny,255,54,Cold Coffee,Regular Day,53,47,47,6
+2026-01-12,Monday,Cloudy,988,58,Veg Thali,Regular Day,175,211,175,0
+2026-01-12,Monday,Cloudy,988,57,Masala Dosa,Regular Day,134,142,134,0
+2026-01-12,Monday,Cloudy,988,48,Fried Rice,Regular Day,134,148,134,0
+2026-01-12,Monday,Cloudy,988,69,Samosa,Regular Day,166,190,166,0
+2026-01-12,Monday,Cloudy,988,42,Veg Sandwich,Regular Day,98,111,98,0
+2026-01-12,Monday,Cloudy,988,47,Cold Coffee,Regular Day,90,104,90,0
+2026-01-13,Tuesday,Sunny,942,175,Veg Thali,Regular Day,219,216,216,3
+2026-01-13,Tuesday,Sunny,942,134,Masala Dosa,Regular Day,155,154,154,1
+2026-01-13,Tuesday,Sunny,942,134,Fried Rice,Regular Day,167,146,146,21
+2026-01-13,Tuesday,Sunny,942,166,Samosa,Regular Day,162,170,162,0
+2026-01-13,Tuesday,Sunny,942,98,Veg Sandwich,Regular Day,138,105,105,33
+2026-01-13,Tuesday,Sunny,942,90,Cold Coffee,Regular Day,128,133,128,0
+2026-01-14,Wednesday,Cold,509,216,Veg Thali,Festival,208,162,162,46
+2026-01-14,Wednesday,Cold,509,154,Masala Dosa,Festival,167,116,116,51
+2026-01-14,Wednesday,Cold,509,146,Fried Rice,Festival,138,117,117,21
+2026-01-14,Wednesday,Cold,509,162,Samosa,Festival,193,164,164,29
+2026-01-14,Wednesday,Cold,509,105,Veg Sandwich,Festival,100,67,67,33
+2026-01-14,Wednesday,Cold,509,128,Cold Coffee,Festival,76,53,53,23
+2026-01-15,Thursday,Cold,991,162,Veg Thali,Regular Day,220,205,205,15
+2026-01-15,Thursday,Cold,991,116,Masala Dosa,Regular Day,182,180,180,2
+2026-01-15,Thursday,Cold,991,117,Fried Rice,Regular Day,174,153,153,21
+2026-01-15,Thursday,Cold,991,164,Samosa,Regular Day,242,210,210,32
+2026-01-15,Thursday,Cold,991,67,Veg Sandwich,Regular Day,88,93,88,0
+2026-01-15,Thursday,Cold,991,53,Cold Coffee,Regular Day,57,70,57,0
+2026-01-16,Friday,Cold,884,,Veg Thali,Regular Day,233,241,233,0
+2026-01-16,Friday,Cold,884,180,Masala Dosa,Regular Day,172,152,152,20
+2026-01-16,Friday,Cold,884,153,Fried Rice,Regular Day,176,142,142,34
+2026-01-16,Friday,Cold,884,210,Samosa,Regular Day,248,204,204,44
+2026-01-16,Friday,Cold,884,88,Veg Sandwich,Regular Day,107,86,86,21
+2026-01-16,Friday,Cold,884,57,Cold Coffee,Regular Day,52,46,46,6
+2026-01-17,Saturday,Cold,450,233,Veg Thali,Regular Day,197,130,130,67
+2026-01-17,Saturday,Cold,450,152,Masala Dosa,Regular Day,121,106,106,15
+2026-01-17,Saturday,Cold,450,142,Fried Rice,Regular Day,112,83,83,29
+2026-01-17,Saturday,Cold,450,204,Samosa,Regular Day,142,94,94,48
+2026-01-17,Saturday,Cold,450,86,Veg Sandwich,Regular Day,67,53,53,14
+2026-01-17,Saturday,Cold,450,46,Cold Coffee,Regular Day,40,29,29,11
+2026-01-18,Sunday,Sunny,295,130,Veg Thali,Regular Day,117,60,60,57
+2026-01-18,Sunday,Sunny,295,106,Masala Dosa,Regular Day,99,47,47,52
+2026-01-18,Sunday,Sunny,,83,Fried Rice,Regular Day,72,53,53,19
+2026-01-18,Sunday,Sunny,295,94,Samosa,Regular Day,78,43,43,35
+2026-01-18,Sunday,Sunny,295,53,Veg Sandwich,Regular Day,50,47,47,3
+2026-01-18,Sunday,Sunny,295,29,Cold Coffee,Regular Day,41,39,39,2
+2026-01-19,Monday,Cold,961,60,Veg Thali,Regular Day,207,259,207,0
+2026-01-19,Monday,Cold,961,47,Masala Dosa,Regular Day,145,200,145,0
+2026-01-19,Monday,Cold,961,53,Fried Rice,Regular Day,147,166,147,0
+2026-01-19,Monday,Cold,961,43,Samosa,Regular Day,151,244,151,0
+2026-01-19,Monday,Cold,961,47,Veg Sandwich,Regular Day,94,95,94,0
+2026-01-19,Monday,Cold,961,39,Cold Coffee,Regular Day,57,47,47,10
+2026-01-20,Tuesday,Cold,1023,207,Veg Thali,Regular Day,292,263,263,29
+2026-01-20,Tuesday,Cold,1023,145,Masala Dosa,Regular Day,209,184,184,25
+2026-01-20,Tuesday,Cold,1023,147,Fried Rice,Regular Day,203,158,158,45
+2026-01-20,Tuesday,Cold,1023,151,Samosa,Regular Day,205,245,205,0
+2026-01-20,Tuesday,Cold,1023,94,Veg Sandwich,Regular Day,122,90,90,32
+2026-01-20,Tuesday,Cold,1023,47,Cold Coffee,Regular Day,62,40,40,22
+2026-01-21,Wednesday,Cold,843,263,Veg Thali,Regular Day,285,207,207,78
+2026-01-21,Wednesday,Cold,843,184,Masala Dosa,Regular Day,227,167,167,60
+2026-01-21,Wednesday,Cold,843,158,Fried Rice,Regular Day,198,154,154,44
+2026-01-21,Wednesday,Cold,843,205,Samosa,Regular Day,235,200,200,35
+2026-01-21,Wednesday,Cold,843,90,Veg Sandwich,Regular Day,96,93,93,3
+2026-01-21,Wednesday,Cold,843,40,Cold Coffee,Regular Day,50,45,45,5
+2026-01-22,Thursday,Cold,944,207,Veg Thali,Regular Day,235,248,235,0
+2026-01-22,Thursday,Cold,944,167,Masala Dosa,Regular Day,209,173,173,36
+2026-01-22,Thursday,Cold,944,154,Fried Rice,Regular Day,176,179,176,0
+2026-01-22,Thursday,Cold,944,200,Samosa,Regular Day,210,206,206,4
+2026-01-22,Thursday,Cold,944,93,Veg Sandwich,Regular Day,119,82,82,37
+2026-01-22,Thursday,Cold,944,45,Cold Coffee,Regular Day,58,36,36,22
+2026-01-23,Friday,Cloudy,890,235,Veg Thali,Regular Day,275,207,207,68
+2026-01-23,Friday,Cloudy,890,173,Masala Dosa,Regular Day,174,149,149,25
+2026-01-23,Friday,Cloudy,890,176,Fried Rice,Regular Day,160,142,142,18
+2026-01-23,Friday,Cloudy,890,,Samosa,Regular Day,226,197,197,29
+2026-01-23,Friday,Cloudy,890,82,Veg Sandwich,Regular Day,120,114,114,6
+2026-01-23,Friday,Cloudy,890,36,Cold Coffee,Regular Day,85,79,79,6
+2026-01-24,Saturday,Sunny,398,207,Veg Thali,Regular Day,148,126,126,22
+2026-01-24,Saturday,Sunny,398,149,Masala Dosa,Regular Day,121,71,71,50
+2026-01-24,Saturday,Sunny,398,142,Fried Rice,Regular Day,114,73,73,41
+2026-01-24,Saturday,Sunny,398,197,Samosa,Regular Day,125,92,92,33
+2026-01-24,Saturday,Sunny,398,114,Veg Sandwich,Regular Day,99,53,53,46
+2026-01-24,Saturday,Sunny,398,79,Cold Coffee,Regular Day,76,38,38,38
+2026-01-25,Sunday,Rainy,254,126,Veg Thali,Regular Day,119,78,78,41
+2026-01-25,Sunday,Rainy,254,71,Masala Dosa,Regular Day,76,70,70,6
+2026-01-25,Sunday,Rainy,254,73,Fried Rice,Regular Day,77,51,51,26
+2026-01-25,Sunday,,254,92,Samosa,Regular Day,87,92,87,0
+2026-01-25,Sunday,Rainy,254,53,Veg Sandwich,Regular Day,51,41,41,10
+2026-01-25,Sunday,Rainy,254,38,Cold Coffee,Regular Day,27,31,27,0
+2026-01-26,Monday,Sunny,301,78,Veg Thali,Holiday,75,47,47,28
+2026-01-26,Monday,Sunny,301,70,Masala Dosa,Holiday,58,32,32,26
+2026-01-26,Monday,Sunny,301,51,Fried Rice,Holiday,46,38,38,8
+2026-01-26,Monday,,301,87,Samosa,Holiday,62,51,51,11
+2026-01-26,Monday,Sunny,301,41,Veg Sandwich,Holiday,43,37,37,6
+2026-01-26,Monday,Sunny,301,27,Cold Coffee,Holiday,40,34,34,6
+2026-01-27,Tuesday,Cloudy,827,47,Veg Thali,Regular Day,160,189,160,0
+2026-01-27,Tuesday,Cloudy,827,32,Masala Dosa,Regular Day,124,146,124,0
+2026-01-27,Tuesday,Cloudy,827,38,Fried Rice,Regular Day,111,129,111,0
+2026-01-27,Tuesday,Cloudy,827,51,Samosa,Regular Day,123,157,123,0
+2026-01-27,Tuesday,Cloudy,827,37,Veg Sandwich,Regular Day,93,89,89,4
+2026-01-27,Tuesday,Cloudy,827,34,Cold Coffee,Regular Day,85,82,82,3
+2026-01-28,Wednesday,Cold,954,160,Veg Thali,Regular Day,255,247,247,8
+2026-01-28,Wednesday,Cold,954,124,Masala Dosa,Regular Day,183,186,183,0
+2026-01-28,Wednesday,Cold,954,111,Fried Rice,Regular Day,170,165,165,5
+2026-01-28,Wednesday,Cold,954,123,Samosa,Regular Day,211,211,211,0
+2026-01-28,Wednesday,Cold,954,89,Veg Sandwich,Regular Day,124,97,97,27
+2026-01-28,Wednesday,Cold,954,82,Cold Coffee,Regular Day,67,54,54,13
+2026-01-29,Thursday,Cloudy,913,247,Veg Thali,Regular Day,246,232,232,14
+2026-01-29,Thursday,Cloudy,913,183,Masala Dosa,Regular Day,206,170,170,36
+2026-01-29,Thursday,Cloudy,913,165,Fried Rice,Regular Day,187,161,161,26
+2026-01-29,Thursday,Cloudy,913,211,Samosa,Regular Day,208,190,190,18
+2026-01-29,Thursday,Cloudy,913,97,Veg Sandwich,Regular Day,107,113,107,0
+2026-01-29,Thursday,Cloudy,913,54,Cold Coffee,Regular Day,82,74,74,8
+2026-01-30,Friday,Cold,757,232,Veg Thali,Regular Day,254,195,195,59
+2026-01-30,Friday,Cold,757,170,Masala Dosa,Regular Day,184,154,154,30
+2026-01-30,Friday,Cold,757,161,Fried Rice,Regular Day,155,138,138,17
+2026-01-30,Friday,Cold,757,190,Samosa,Regular Day,198,187,187,11
+2026-01-30,Friday,Cold,757,107,Veg Sandwich,Regular Day,102,97,97,5
+2026-01-30,Friday,Cold,757,74,Cold Coffee,Regular Day,61,53,53,8
+2026-01-31,Saturday,Cold,415,195,Veg Thali,Regular Day,161,106,106,55
+2026-01-31,Saturday,Cold,415,154,Masala Dosa,Regular Day,124,98,98,26
+2026-01-31,Saturday,Cold,415,138,Fried Rice,Regular Day,113,97,97,16
+2026-01-31,Saturday,Cold,415,187,Samosa,Regular Day,139,102,102,37
+2026-01-31,Saturday,Cold,415,97,Veg Sandwich,Regular Day,71,56,56,15
+2026-01-31,Saturday,Cold,415,53,Cold Coffee,Regular Day,42,41,41,1
+2026-02-01,Sunday,Sunny,302,106,Veg Thali,Regular Day,108,65,65,43
+2026-02-01,Sunday,Sunny,302,98,Masala Dosa,Regular Day,86,72,72,14
+2026-02-01,Sunday,Sunny,302,97,Fried Rice,Regular Day,85,35,35,50
+2026-02-01,Sunday,Sunny,302,102,Samosa,Regular Day,81,49,49,32
+2026-02-01,Sunday,Sunny,302,56,Veg Sandwich,Regular Day,53,24,24,29
+2026-02-01,Sunday,Sunny,302,41,Cold Coffee,Regular Day,56,42,42,14
+2026-02-02,Monday,Hot,1040,65,Veg Thali,Regular Day,174,215,174,0
+2026-02-02,Monday,Hot,1040,72,Masala Dosa,Regular Day,140,157,140,0
+2026-02-02,Monday,Hot,1040,35,Fried Rice,Regular Day,112,115,112,0
+2026-02-02,Monday,Hot,1040,49,Samosa,Regular Day,110,155,110,0
+2026-02-02,Monday,Hot,1040,24,Veg Sandwich,Regular Day,114,131,114,0
+2026-02-02,Monday,Hot,1040,42,Cold Coffee,Regular Day,131,189,131,0
+2026-02-03,Tuesday,Sunny,873,174,Veg Thali,Regular Day,250,224,224,26
+2026-02-03,Tuesday,Sunny,873,140,Masala Dosa,Regular Day,172,148,148,24
+2026-02-03,Tuesday,Sunny,873,112,Fried Rice,Regular Day,159,136,136,23
+2026-02-03,Tuesday,Sunny,873,110,Samosa,Regular Day,165,137,137,28
+2026-02-03,Tuesday,Sunny,873,114,Veg Sandwich,Regular Day,129,120,120,9
+2026-02-03,Tuesday,Sunny,873,131,Cold Coffee,Regular Day,146,138,138,8
+2026-02-04,Wednesday,Sunny,758,224,Veg Thali,Regular Day,256,212,212,44
+2026-02-04,Wednesday,Sunny,758,148,Masala Dosa,Regular Day,162,132,132,30
+2026-02-04,Wednesday,Sunny,758,136,Fried Rice,Regular Day,148,119,119,29
+2026-02-04,Wednesday,Sunny,758,137,Samosa,Regular Day,167,153,153,14
+2026-02-04,Wednesday,Sunny,758,120,Veg Sandwich,Regular Day,144,116,116,28
+2026-02-04,Wednesday,Sunny,758,138,Cold Coffee,Regular Day,135,139,135,0
+2026-02-05,Thursday,Sunny,854,212,Veg Thali,Regular Day,234,197,197,37
+2026-02-05,Thursday,Sunny,854,132,Masala Dosa,Regular Day,156,143,143,13
+2026-02-05,Thursday,Sunny,854,119,Fried Rice,Regular Day,129,117,117,12
+2026-02-05,Thursday,Sunny,854,153,Samosa,Regular Day,160,151,151,9
+2026-02-05,Thursday,Sunny,854,116,Veg Sandwich,Regular Day,138,118,118,20
+2026-02-05,Thursday,Sunny,854,135,Cold Coffee,Regular Day,135,143,135,0
+2026-02-06,Friday,Cloudy,793,197,Veg Thali,Regular Day,234,202,202,32
+2026-02-06,Friday,Cloudy,793,143,Masala Dosa,Regular Day,142,160,142,0
+2026-02-06,Friday,Cloudy,793,117,Fried Rice,Regular Day,150,112,112,38
+2026-02-06,Friday,Cloudy,793,151,Samosa,Regular Day,176,157,157,19
+2026-02-06,Friday,Cloudy,793,118,Veg Sandwich,Regular Day,127,103,103,24
+2026-02-06,Friday,Cloudy,793,135,Cold Coffee,Regular Day,111,107,107,4
+2026-02-07,Saturday,Cold,506,202,Veg Thali,Regular Day,159,95,95,64
+2026-02-07,Saturday,Cold,506,142,Masala Dosa,Regular Day,124,101,101,23
+2026-02-07,Saturday,Cold,506,112,Fried Rice,Regular Day,98,76,76,22
+2026-02-07,Saturday,Cold,506,157,Samosa,Regular Day,151,100,100,51
+2026-02-07,Saturday,Cold,506,103,Veg Sandwich,Regular Day,89,51,51,38
+2026-02-07,Saturday,Cold,506,107,Cold Coffee,Regular Day,74,18,18,56
+2026-02-08,Sunday,Hot,280,95,Veg Thali,Regular Day,78,76,76,2
+2026-02-08,Sunday,Hot,280,101,Masala Dosa,Regular Day,71,68,68,3
+2026-02-08,Sunday,Hot,280,76,Fried Rice,Regular Day,60,29,29,31
+2026-02-08,Sunday,Hot,280,100,Samosa,Regular Day,72,64,64,8
+2026-02-08,Sunday,Hot,280,51,Veg Sandwich,Regular Day,51,27,27,24
+2026-02-08,Sunday,Hot,280,18,Cold Coffee,Regular Day,43,65,43,0
+2026-02-09,Monday,Cloudy,872,76,Veg Thali,Regular Day,164,184,164,0
+2026-02-09,Monday,Cloudy,872,68,Masala Dosa,Regular Day,122,149,122,0
+2026-02-09,Monday,Cloudy,872,29,Fried Rice,Regular Day,100,119,100,0
+2026-02-09,Monday,Cloudy,872,64,Samosa,Regular Day,164,185,164,0
+2026-02-09,Monday,Cloudy,872,27,Veg Sandwich,Regular Day,78,92,78,0
+2026-02-09,Monday,Cloudy,872,43,Cold Coffee,Regular Day,93,86,86,7
+2026-02-10,Tuesday,Hot,827,164,Veg Thali,Regular Day,184,173,173,11
+2026-02-10,Tuesday,Hot,827,122,Masala Dosa,Regular Day,156,102,102,54
+2026-02-10,Tuesday,Hot,827,100,Fried Rice,Regular Day,131,104,104,27
+2026-02-10,Tuesday,Hot,827,164,Samosa,Regular Day,158,128,128,30
+2026-02-10,Tuesday,Hot,827,78,Veg Sandwich,Regular Day,102,104,102,0
+2026-02-10,Tuesday,Hot,827,86,Cold Coffee,Regular Day,128,152,128,0
+2026-02-11,Wednesday,Cloudy,778,173,Veg Thali,Regular Day,192,192,192,0
+2026-02-11,Wednesday,Cloudy,778,102,Masala Dosa,Regular Day,139,132,132,7
+2026-02-11,Wednesday,Cloudy,778,104,Fried Rice,Regular Day,155,132,132,23
+2026-02-11,Wednesday,Cloudy,778,128,Samosa,Regular Day,180,157,157,23
+2026-02-11,Wednesday,Cloudy,778,102,Veg Sandwich,Regular Day,114,94,94,20
+2026-02-11,Wednesday,Cloudy,778,128,Cold Coffee,Regular Day,115,100,100,15
+2026-02-12,Thursday,Hot,794,,Veg Thali,Regular Day,190,159,159,31
+2026-02-12,Thursday,Hot,794,132,Masala Dosa,Regular Day,158,109,109,49
+2026-02-12,Thursday,Hot,794,132,Fried Rice,Regular Day,136,115,115,21
+2026-02-12,Thursday,Hot,794,157,Samosa,Regular Day,148,117,117,31
+2026-02-12,Thursday,Hot,794,94,Veg Sandwich,Regular Day,109,100,100,9
+2026-02-12,Thursday,Hot,794,100,Cold Coffee,Regular Day,154,174,154,0
+2026-02-13,Friday,Cloudy,1179,159,Veg Thali,Campus Event,315,302,302,13
+2026-02-13,Friday,Cloudy,1179,109,Masala Dosa,Campus Event,197,239,197,0
+2026-02-13,Friday,Cloudy,1179,115,Fried Rice,Campus Event,214,209,209,5
+2026-02-13,Friday,Cloudy,1179,117,Samosa,Campus Event,248,275,248,0
+2026-02-13,Friday,Cloudy,1179,100,Veg Sandwich,Campus Event,162,156,156,6
+2026-02-13,Friday,Cloudy,1179,154,Cold Coffee,Campus Event,178,132,132,46
+2026-02-14,Saturday,Hot,859,302,Veg Thali,Campus Event,244,129,129,115
+2026-02-14,Saturday,Hot,859,197,Masala Dosa,Campus Event,184,126,126,58
+2026-02-14,Saturday,Hot,859,209,Fried Rice,Campus Event,176,120,120,56
+2026-02-14,Saturday,Hot,859,248,Samosa,Campus Event,178,137,137,41
+2026-02-14,Saturday,Hot,859,156,Veg Sandwich,Campus Event,145,120,120,25
+2026-02-14,Saturday,Hot,859,132,Cold Coffee,Campus Event,169,153,153,16
+2026-02-15,Sunday,Hot,160,129,Veg Thali,Regular Day,90,78,78,12
+2026-02-15,Sunday,Hot,160,126,Masala Dosa,Regular Day,80,33,33,47
+2026-02-15,Sunday,Hot,160,120,Fried Rice,Regular Day,89,51,51,38
+2026-02-15,Sunday,Hot,160,137,Samosa,Regular Day,97,59,59,38
+2026-02-15,Sunday,Hot,160,120,Veg Sandwich,Regular Day,79,50,50,29
+2026-02-15,Sunday,Hot,160,153,Cold Coffee,Regular Day,97,76,76,21
+2026-02-16,Monday,Sunny,928,78,Veg Thali,Regular Day,198,196,196,2
+2026-02-16,Monday,Sunny,928,33,Masala Dosa,Regular Day,114,139,114,0
+2026-02-16,Monday,Sunny,928,51,Fried Rice,Regular Day,130,138,130,0
+2026-02-16,Monday,Sunny,928,59,Samosa,Regular Day,134,120,120,14
+2026-02-16,Monday,Sunny,928,50,Veg Sandwich,Regular Day,116,114,114,2
+2026-02-16,Monday,Sunny,928,76,Cold Coffee,Regular Day,131,154,131,0
+2026-02-17,Tuesday,Cloudy,959,196,Veg Thali,Regular Day,218,218,218,0
+2026-02-17,Tuesday,Cloudy,959,114,Masala Dosa,Regular Day,179,167,167,12
+2026-02-17,Tuesday,Cloudy,959,130,Fried Rice,Regular Day,159,151,151,8
+2026-02-17,Tuesday,Cloudy,959,120,Samosa,Regular Day,185,192,185,0
+2026-02-17,Tuesday,Cloudy,959,114,Veg Sandwich,Regular Day,126,121,121,5
+2026-02-17,Tuesday,Cloudy,959,131,Cold Coffee,Regular Day,138,100,100,38
+2026-02-18,Wednesday,Hot,743,218,Veg Thali,Regular Day,230,186,186,44
+2026-02-18,Wednesday,Hot,743,167,Masala Dosa,Regular Day,173,138,138,35
+2026-02-18,Wednesday,Hot,743,151,Fried Rice,Regular Day,137,118,118,19
+2026-02-18,Wednesday,Hot,743,185,Samosa,Regular Day,180,133,133,47
+2026-02-18,Wednesday,Hot,743,121,Veg Sandwich,Regular Day,120,102,102,18
+2026-02-18,Wednesday,Hot,743,100,Cold Coffee,Regular Day,144,134,134,10
+2026-02-19,Thursday,Cold,830,186,Veg Thali,Regular Day,219,218,218,1
+2026-02-19,Thursday,Cold,830,138,Masala Dosa,Regular Day,170,163,163,7
+2026-02-19,Thursday,Cold,830,118,Fried Rice,Regular Day,170,155,155,15
+2026-02-19,Thursday,Cold,830,133,Samosa,Regular Day,180,196,180,0
+2026-02-19,Thursday,Cold,830,102,Veg Sandwich,Regular Day,104,87,87,17
+2026-02-19,Thursday,Cold,830,134,Cold Coffee,Regular Day,100,44,44,56
+2026-02-20,Friday,Sunny,871,218,Veg Thali,Regular Day,241,212,212,29
+2026-02-20,Friday,Sunny,871,163,Masala Dosa,Regular Day,164,154,154,10
+2026-02-20,Friday,Sunny,871,155,Fried Rice,Regular Day,152,146,146,6
+2026-02-20,Friday,Sunny,871,180,Samosa,Regular Day,171,144,144,27
+2026-02-20,Friday,Sunny,871,87,Veg Sandwich,Regular Day,124,92,92,32
+2026-02-20,Friday,Sunny,871,44,Cold Coffee,Regular Day,113,123,113,0
+2026-02-21,Saturday,Sunny,428,212,Veg Thali,Regular Day,180,120,120,60
+2026-02-21,Saturday,Sunny,428,154,Masala Dosa,Regular Day,119,106,106,13
+2026-02-21,Saturday,Sunny,428,146,Fried Rice,Regular Day,102,73,73,29
+2026-02-21,Saturday,Sunny,428,144,Samosa,Regular Day,119,98,98,21
+2026-02-21,Saturday,Sunny,428,92,Veg Sandwich,Regular Day,76,50,50,26
+2026-02-21,Saturday,Sunny,428,113,Cold Coffee,Regular Day,100,66,66,34
+2026-02-22,Sunday,Sunny,297,120,Veg Thali,Regular Day,105,69,69,36
+2026-02-22,Sunday,Sunny,297,106,Masala Dosa,Regular Day,92,95,92,0
+2026-02-22,Sunday,Sunny,297,73,Fried Rice,Regular Day,69,59,59,10
+2026-02-22,Sunday,Sunny,297,98,Samosa,Regular Day,78,78,78,0
+2026-02-22,Sunday,Sunny,297,50,Veg Sandwich,Regular Day,48,40,40,8
+2026-02-22,Sunday,Sunny,297,66,Cold Coffee,Regular Day,58,39,39,19
+2026-02-23,Monday,Hot,884,69,Veg Thali,Exam Week,183,194,183,0
+2026-02-23,Monday,Hot,884,92,Masala Dosa,Exam Week,136,160,136,0
+2026-02-23,Monday,Hot,884,59,Fried Rice,Exam Week,130,124,124,6
+2026-02-23,Monday,Hot,884,78,Samosa,Exam Week,132,153,132,0
+2026-02-23,Monday,Hot,884,,Veg Sandwich,Exam Week,109,137,109,0
+2026-02-23,Monday,Hot,884,39,Cold Coffee,Exam Week,141,183,141,0
+2026-02-24,Tuesday,,957,183,Veg Thali,Exam Week,253,254,253,0
+2026-02-24,Tuesday,Sunny,957,136,Masala Dosa,Exam Week,173,177,173,0
+2026-02-24,Tuesday,Sunny,957,124,Fried Rice,Exam Week,147,170,147,0
+2026-02-24,Tuesday,Sunny,957,132,Samosa,Exam Week,211,180,180,31
+2026-02-24,Tuesday,Sunny,957,109,Veg Sandwich,Exam Week,147,143,143,4
+2026-02-24,Tuesday,Sunny,957,141,Cold Coffee,Exam Week,204,190,190,14
+2026-02-25,Wednesday,Cloudy,942,253,Veg Thali,Exam Week,262,255,255,7
+2026-02-25,Wednesday,Cloudy,942,173,Masala Dosa,Exam Week,208,180,180,28
+2026-02-25,Wednesday,Cloudy,942,147,Fried Rice,Exam Week,172,163,163,9
+2026-02-25,Wednesday,Cloudy,942,180,Samosa,Exam Week,227,229,227,0
+2026-02-25,Wednesday,Cloudy,942,143,Veg Sandwich,Exam Week,164,149,149,15
+2026-02-25,Wednesday,Cloudy,942,190,Cold Coffee,Exam Week,160,136,136,24
+2026-02-26,Thursday,Sunny,996,255,Veg Thali,Exam Week,312,259,259,53
+2026-02-26,Thursday,Sunny,996,180,Masala Dosa,Exam Week,186,173,173,13
+2026-02-26,Thursday,Sunny,996,163,Fried Rice,Exam Week,199,178,178,21
+2026-02-26,Thursday,Sunny,996,227,Samosa,Exam Week,250,236,236,14
+2026-02-26,Thursday,Sunny,996,149,Veg Sandwich,Exam Week,161,156,156,5
+2026-02-26,Thursday,Sunny,996,136,Cold Coffee,Exam Week,190,168,168,22
+2026-02-27,Friday,Cloudy,999,259,Veg Thali,Exam Week,264,271,264,0
+2026-02-27,Friday,Cloudy,999,173,Masala Dosa,Exam Week,197,189,189,8
+2026-02-27,Friday,Cloudy,999,178,Fried Rice,Exam Week,188,170,170,18
+2026-02-27,Friday,Cloudy,999,236,Samosa,Exam Week,286,230,230,56
+2026-02-27,Friday,Cloudy,999,156,Veg Sandwich,Exam Week,180,142,142,38
+2026-02-27,Friday,Cloudy,999,168,Cold Coffee,Exam Week,147,113,113,34
+2026-02-28,Saturday,Hot,656,264,Veg Thali,Exam Week,198,145,145,53
+2026-02-28,Saturday,Hot,656,189,Masala Dosa,Exam Week,156,82,82,74
+2026-02-28,Saturday,Hot,656,170,Fried Rice,Exam Week,124,77,77,47
+2026-02-28,Saturday,Hot,656,230,Samosa,Exam Week,149,96,96,53
+2026-02-28,Saturday,Hot,656,142,Veg Sandwich,Exam Week,130,93,93,37
+2026-02-28,Saturday,Hot,656,113,Cold Coffee,Exam Week,121,134,121,0
+2026-03-01,Sunday,Cloudy,411,145,Veg Thali,Exam Week,114,108,108,6
+2026-03-01,Sunday,Cloudy,411,82,Masala Dosa,Exam Week,82,81,81,1
+2026-03-01,Sunday,Cloudy,411,77,Fried Rice,Exam Week,81,56,56,25
+2026-03-01,Sunday,Cloudy,411,96,Samosa,Exam Week,108,110,108,0
+2026-03-01,Sunday,Cloudy,411,93,Veg Sandwich,Exam Week,89,45,45,44
+2026-03-01,Sunday,Cloudy,411,121,Cold Coffee,Exam Week,96,52,52,44
+2026-03-02,Monday,Sunny,832,108,Veg Thali,Exam Week,185,217,185,0
+2026-03-02,Monday,Sunny,832,81,Masala Dosa,Exam Week,142,150,142,0
+2026-03-02,Monday,Sunny,832,56,Fried Rice,Exam Week,131,130,130,1
+2026-03-02,Monday,Sunny,832,108,Samosa,Exam Week,175,155,155,20
+2026-03-02,Monday,Sunny,832,45,Veg Sandwich,Exam Week,128,138,128,0
+2026-03-02,Monday,Sunny,832,52,Cold Coffee,Exam Week,122,166,122,0
+2026-03-03,Tuesday,Cloudy,929,185,Veg Thali,Regular Day,212,238,212,0
+2026-03-03,Tuesday,Cloudy,929,142,Masala Dosa,Regular Day,177,144,144,33
+2026-03-03,Tuesday,Cloudy,929,130,Fried Rice,Regular Day,143,146,143,0
+2026-03-03,Tuesday,Cloudy,929,155,Samosa,Regular Day,184,223,184,0
+2026-03-03,Tuesday,Cloudy,929,128,Veg Sandwich,Regular Day,129,108,108,21
+2026-03-03,Tuesday,Cloudy,929,122,Cold Coffee,Regular Day,124,95,95,29
+2026-03-04,Wednesday,Cloudy,340,212,Veg Thali,Festival,191,157,157,34
+2026-03-04,Wednesday,Cloudy,340,144,Masala Dosa,Festival,132,103,103,29
+2026-03-04,Wednesday,Cloudy,340,143,Fried Rice,Festival,110,92,92,18
+2026-03-04,Wednesday,Cloudy,340,184,Samosa,Festival,145,112,112,33
+2026-03-04,Wednesday,Cloudy,340,108,Veg Sandwich,Festival,83,69,69,14
+2026-03-04,Wednesday,Cloudy,340,95,Cold Coffee,Festival,76,46,46,30
+2026-03-05,Thursday,Hot,781,157,Veg Thali,Regular Day,186,160,160,26
+2026-03-05,Thursday,Hot,781,103,Masala Dosa,Regular Day,116,96,96,20
+2026-03-05,Thursday,Hot,781,92,Fried Rice,Regular Day,121,111,111,10
+2026-03-05,Thursday,Hot,781,112,Samosa,Regular Day,137,136,136,1
+2026-03-05,Thursday,Hot,781,69,Veg Sandwich,Regular Day,113,93,93,20
+2026-03-05,Thursday,Hot,781,46,Cold Coffee,Regular Day,109,140,109,0
+2026-03-06,Friday,Hot,814,160,Veg Thali,Regular Day,211,184,184,27
+2026-03-06,Friday,Hot,814,96,Masala Dosa,Regular Day,130,112,112,18
+2026-03-06,Friday,Hot,814,111,Fried Rice,Regular Day,113,121,113,0
+2026-03-06,Friday,Hot,814,136,Samosa,Regular Day,149,125,125,24
+2026-03-06,Friday,Hot,814,93,Veg Sandwich,Regular Day,123,108,108,15
+2026-03-06,Friday,Hot,814,109,Cold Coffee,Regular Day,138,153,138,0
+2026-03-07,Saturday,Cold,486,184,Veg Thali,Regular Day,169,104,104,65
+2026-03-07,Saturday,Cold,486,112,Masala Dosa,Regular Day,116,96,96,20
+2026-03-07,Saturday,Cold,486,113,Fried Rice,Regular Day,116,87,87,29
+2026-03-07,Saturday,Cold,486,125,Samosa,Regular Day,133,110,110,23
+2026-03-07,Saturday,Cold,486,108,Veg Sandwich,Regular Day,82,40,40,42
+2026-03-07,Saturday,Cold,486,138,Cold Coffee,Regular Day,87,29,29,58
